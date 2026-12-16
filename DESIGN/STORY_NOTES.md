@@ -2922,3 +2922,124 @@ been left otherwise untouched).
   [`Locations/Hospital.md`](Locations/Hospital.md) (Arrival/Setup, Storyline, Important Rooms,
   both blueprint diagram nodes, Characters Encountered, Major Scripted Events, and Unresolved Ideas
   — the "does Richard ever learn what happened" open item is removed, since it no longer applies).
+
+## Proposal — Ravenwood town traversal, POI expansion (2026-12-16, NOT YET APPROVED)
+
+> Raised while finalising the city blueprint against the built map
+> (`GIToez/Deadlock-Protocol`, `mapper/rooms/rm_ravenwood.tmj`). Three findings and one
+> design proposal. Nothing here is canon until the owner says so.
+
+### Finding 1 — three street names in the scripts did not exist on the map
+
+The scripts named **Caldwell Avenue** (Pearl's corner), **Jefferson Street** (the library) and
+**Dellwood Street** (Pearl's note; the Fire Station dispatch board). None was on the map.
+Conversely six map streets — Wren, Heron, Shrike, Kestrel, Chestnut, Willow — were named in no
+script at all.
+
+**Owner's decision: the map wins.** Eight references across three files:
+
+| file | from | to | status |
+|---|---|---|---|
+| `Locations/Downtown_Ravenwood.md` ×4 | Caldwell Ave, Jefferson St, Dellwood St ×2 | Heron, Chestnut, Willow | **done** |
+| `Scripts/Chapter_2_Police_Station.md` | `DELLWOOD ST` | `WILLOW ST` | **done** |
+| `Scripts/Chapter_2_Ravenwood.md` ×3 | Caldwell Ave, Dellwood St, Jefferson St | Heron, Willow, Chestnut | **pending — see below** |
+
+`Chapter_2_Ravenwood.md` has substantial uncommitted work in a local clone, so its three
+renames were applied to that working copy rather than committed here, to avoid a conflict.
+They land when that work is committed.
+
+Note for anyone running a find-and-replace: **Caldwell is also a surname** — Janeth Caldwell,
+hotel guest, Room 112. Only "Caldwell Avenue" is a street.
+
+### Finding 2 — the Hargrove house is already written, in two halves, and nobody joined them
+
+Pearl's note: *"We went to find the Hargrove family on Dellwood Street."* The Fire Station
+dispatch board: *"11:52 PM — STRUCTURE FIRE, DELLWOOD ST — DISREGARD, MULTIPLE CASUALTY."*
+Same street, same night. Under the rename both read Willow Street.
+
+**Proposal:** make the burnt frontage planned on Willow *be* the Hargrove house. A player who
+read the note downtown and the dispatch board in the southwest can find the house in between
+and work out what happened to Pearl, unprompted. One building, no new systems. Keep Pearl's
+body out of it — a diner apron in the yard and nothing else, consistent with how the game
+treats minor environmental deaths.
+
+### Finding 3 — the town is the dungeon, and it had no traversal design
+
+Downtown is explicitly *"a deliberately linear, non-gated stretch. No keys, no locks, no
+backtracking."* Correct for a hub, but it is also fully solved on first visit and has nothing
+to say on visits two through five, which is a pacing hole rather than a rest beat.
+
+**Proposal — RE3 / Silent Hill town traversal.** The topology is the puzzle: learn the streets,
+hit something impassable, find the way round, and the way round becomes a permanent shortcut.
+Canon already supplies the anchor in the **Ravenwood Street Map** (Sc.9, guardhouse corkboard).
+
+A fixed obstacle vocabulary, one obstacle one answer: bollard line (keycard, at its own panel) ·
+wreck/collapse/fire (never clears — detour, or bait the Conglomerate into it) · chained alley
+gate (bolt cutters) · shutter or hasp (tire iron) · deadbolt (that building's own key, held
+nearby) · barricaded from the inside (reach the far side once) · the Conglomerate (leave).
+
+**The shortcut rule:** anything barricaded from the inside opens permanently the first time Jim
+reaches its far side. Canon already teaches this with the three park gates; this applies the
+same grammar town-wide, at building scale.
+
+**Mandatory means self-contained:** if a cut-through is required, its solution is inside the
+pocket it gates. Cross-town errands stay optional shortcuts, so district order remains open.
+
+Highest-value single change: give the canon **Bolt Cutters** a second and third use. They
+currently open one optional locker; letting them also cut two town alley gates turns a
+southwest side-trip into something that pays off in the middle of the grid and again out east.
+
+This also answers a question `Creatures/Zombie_Conglomerate.md` leaves open — *which specific
+blocked locations use baiting* — with three: the Main Street wreck, the Willow collapse, and
+the Kestrel/Chestnut quarantine barrier.
+
+### Finding 4 — the Monastery is the one district that breaks CANON's own rule
+
+`CANON.md` requires secondary locations to *"stay woven into the same interlocking puzzle, not
+fully separate optional side content."* Four districts comply. The Monastery's two outlying
+locations — Overlook Trail, Hillside Cemetery — are both optional lore, so the Bell Tower puzzle
+is entirely self-contained and the outlying locations are decoration.
+
+**Proposal:** the **fourth bell clue is on a founder's gravestone at Hillside Cemetery.** The
+Chapel mural, the Library prayer book and the Cloister statue give three; the fourth is outside
+the walls. Thematically right — the crests are founder-themed — and it makes the cemetery
+load-bearing without touching the bell logic.
+
+### Proposed new Downtown locations
+
+**Tier 1, each closing a loop already open in the scripts:** the Hargrove house; Kessler's Auto
+Repair (holds the Tire Iron); Telephone Exchange (City Hall's *"lost contact with the northeast
+substation"*); Ravenwood Veterinary Clinic (the Gazette's *"unusual animal deaths near North
+Ridge"*); Ravenwood Gazette office; Sinclair gas station; Greyhound bus depot (City Hall's
+evacuation routes, *"all crossed out one by one"*); Ravenwood Funeral Home.
+
+**Tier 2, town texture and bodies for the cut-through network:** Doyle's Tap, Vance's Market,
+the bakery, thrift store, Ravenwood Cinema, Savings & Loan, pawn shop, laundromat, dentist,
+First Presbyterian, bowling alley, Ravenwood Motel.
+
+### Deliberately not proposed
+
+- No sixth mandatory puzzle; no locks on the critical path downtown.
+- **No fire axe at the Fire Station.** It holds the bolt cutters, which are load-bearing for the
+  Property & Evidence Room. The two existing axes (Hospital Ambulance Bay, Academy Maintenance
+  Basement) stay separate items.
+- No change to any district's puzzle philosophy.
+
+### Open questions
+
+1. **Generator Fuel.** Canon puts it at an unnamed secondary near the Academy. The map now has a
+   farm in the north outskirts with a fuel drum — outside every district, so it belongs to
+   nobody, which is what that item wants. Acceptable?
+2. **The Conglomerate's Stage 3 street.** Cedar between Heron and Raven is the opening corridor
+   *and* the shared stem of all three gate routes — the strongest choice, and also the hotel's
+   own street.
+3. **The Academy's two-hop chain** (Athletic Field → fuel → Maintenance Basement → axe → East
+   Wing) is the only one in the game; every other district is one hop. Deliberate outlier or trim?
+4. **Map annotation.** Without the street map marking blocked streets and opened shortcuts, a
+   16-block town with a dozen closures is hard to hold in your head. Does it get built?
+
+### Where the drawings live
+
+`GIToez/Deadlock-Protocol`, `tools/mapper/blueprint/` — five generators and six sheets, every
+coordinate read from the `.tmj`, so they re-render rather than needing to be kept up to date by
+hand. `ravenwood_MASTER.png` is all of it on one sheet.

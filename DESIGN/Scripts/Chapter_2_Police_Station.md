@@ -582,7 +582,7 @@ re-secures behind him.
 Two blocks from the station, the fire station's bay doors stand open. A dispatch board is covered
 in call sheets, the final entry stopping mid-sentence:
 
-> 11:52 PM — STRUCTURE FIRE, DELLWOOD ST — DISREGARD, MULTIPLE CASUALTY — REQUESTING PD BACKUP,
+> 11:52 PM — STRUCTURE FIRE, WILLOW ST — DISREGARD, MULTIPLE CASUALTY — REQUESTING PD BACKUP,
 > REQUESTING —
 
 ### Optional — equipment lockers

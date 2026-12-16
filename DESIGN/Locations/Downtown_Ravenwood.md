@@ -29,11 +29,11 @@ streets east.
 
 ## Storyline
 
-- **Pearl's Diner.** A classic 24-hour roadside diner on the corner of Main Street and Caldwell
-  Avenue — neon sign still buzzing unevenly, front windows partially shattered, door hanging open.
+- **Pearl's Diner.** A classic 24-hour roadside diner on the corner of Main Street and Heron
+  Street — neon sign still buzzing unevenly, front windows partially shattered, door hanging open.
   Recently abandoned rather than long-dead: coffee cups still on the counter, a half-eaten plate at
   a booth, a jukebox still quietly cycling through songs. A handwritten note taped to the register
-  explains the owner left to check on a specific family on Dellwood Street. Supplies available:
+  explains the owner left to check on a specific family on Willow Street. Supplies available:
   food items, a Medkit behind the counter, a flashlight in the lost-and-found box.
 
   ![Pearl's Diner — room concept](../Assets/Reference/downtown_pearls_diner_concept.png)
@@ -55,7 +55,7 @@ streets east.
   > AI-generated room concept (2026-08-14), matching the elevated 3/4 top-down perspective and
   > diamond-tiled floor established by
   > [`Assets/Reference/police_station_bullpen_concept.png`](../Assets/Reference/police_station_bullpen_concept.png).
-- **The Ravenwood Public Library.** A 1930s civic building on Jefferson Street, one door hanging
+- **The Ravenwood Public Library.** A 1930s civic building on Chestnut Street, one door hanging
   open. Dark except for red emergency exit lighting; tall shelves cast long shadows over an
   overturned reading room. The reference section at the rear holds the first hint of Black Vein by
   name: a geological survey map of the mountain region with tunnel sections circled in red pen and
@@ -131,7 +131,7 @@ Pharmacy and Riverside Apartments are optional detours off the linear path, not 
 
 ### Documents
 
-- Pearl's own handwritten note (register) — she went to check on the Hargrove family on Dellwood
+- Pearl's own handwritten note (register) — she went to check on the Hargrove family on Willow
   Street.
 - Sealed requisition log (Ravenwood Pharmacy, walk-in cooler) — months of unmarked bulk sedative/
   anti-inflammatory orders against a purchase-order number also seen at Steelgate Refinery.
