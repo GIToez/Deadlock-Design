@@ -9,6 +9,39 @@
 > Supersedes the loose description in [`STORY_NOTES.md`](../STORY_NOTES.md) → "Ravenwood City
 > Layout — Cross-Validated."
 
+## The sheets
+
+Drawn to scale from `mapper/rooms/rm_ravenwood.tmj` in `GIToez/Deadlock-Protocol`. Every
+coordinate is read from the map itself, so these are regenerated rather than maintained by hand —
+`tools/mapper/blueprint/` holds the five generators. Re-run them after any map change.
+
+**Everything on one sheet:**
+
+![Ravenwood — master blueprint](../Assets/Reference/ravenwood_blueprint_master.png)
+
+**The valley** — districts, approach roads, the seal:
+
+![Ravenwood — the valley](../Assets/Reference/ravenwood_blueprint_valley.png)
+
+**Downtown buildings** — every block populated, cut-throughs and key items marked:
+
+![Ravenwood — downtown buildings](../Assets/Reference/ravenwood_blueprint_buildings.png)
+
+**Traversal** — obstacles, the five loops, Conglomerate territory by crest count:
+
+![Ravenwood — traversal](../Assets/Reference/ravenwood_blueprint_traversal.png)
+
+**The five districts** — critical path, crest, and which secondary building holds the tool that
+unlocks which room:
+
+![Ravenwood — the five districts](../Assets/Reference/ravenwood_blueprint_districts.png)
+
+**The map as actually painted**, rendered from the tile layers rather than from the design —
+8.0% buildings, 26.9% road, 46.8% empty grass, 26.4% deliberately bare:
+
+![Ravenwood — as painted](../Assets/Reference/ravenwood_map_as_painted.png)
+
+
 ## The grid as built
 
 973 × 765 tiles — 15568 × 12240 px. Five streets each way on a 17-tile cross-section (two lanes,
@@ -168,3 +201,129 @@ new map. But two of its stages assume city geometry:
 - **The sewer network.** The concept map's strongest idea and still absent from every document.
   Wants its own blueprint: entrances, which connect to which, what is flooded until when.
 - **The Quarantine Checkpoint** east of the Hospital, on the concept map and not yet placed.
+
+---
+
+## Town traversal — the city is the dungeon
+
+This implements, rather than overrides, the locked `CITY DESIGN` direction: *"Ravenwood is not a
+series of corridors connecting five main buildings. It is a city... The streets between the five
+districts are their own environment — explorable, dangerous, rewarding, and full of secondary
+content that exists independently of the main objective."*
+
+The topology is the puzzle. Learn the streets, hit something impassable, find the way round, and
+the way round becomes a permanent shortcut that shortens the next trip. Back-and-forth is the
+content, not a tax on it.
+
+**This does not change the Downtown intro stretch.** `Downtown_Ravenwood.md` covers the short
+linear run between Memorial Park and the open-order district phase — Pearl's, the Pharmacy, the
+Library, City Hall, Riverside Apartments — and that stays linear, non-gated, no crest. Everything
+below is the *wider city* either side of it.
+
+### The obstacle vocabulary
+
+Small and fixed, so the player learns to read the town at a glance. One obstacle, one answer.
+
+| obstacle | opens with | permanent? |
+|---|---|---|
+| Bollard line (B1–B3) | Override Keycard, at that line's own panel | lowers for good |
+| Wreck / collapse / fire | nothing — detour, or bait the Conglomerate into it | permanent block |
+| Chained alley gate | Bolt Cutters | permanent open |
+| Shutter or hasp | Tire Iron | permanent open |
+| Deadbolted front door | that building's own key, held nearby | permanent open |
+| Barricaded from the inside | reach the far side once | **the shortcut rule** |
+| The Conglomerate | nothing. Leave. | moves with crest count |
+
+### The shortcut rule
+
+**Anything barricaded from the inside opens permanently the first time Jim reaches its far side.**
+
+The three park gates already teach this. The town speaks the same grammar everywhere after, at
+building scale — so a door reached the long way round, from an alley, becomes a two-way shortcut.
+
+### Mandatory means self-contained
+
+If a cut-through is required to get somewhere, its solution is **inside the pocket it gates** — the
+player can always see the problem and its answer together. Puzzles that span the town stay
+optional. This is what the five districts already do; it just extends to the streets.
+
+**No district is ever gated.** Crest order stays open, so every district keeps a route that needs
+no building.
+
+### Key items
+
+| item | source | opens |
+|---|---|---|
+| Ravenwood Street Map | guardhouse corkboard | the town map view |
+| Bollard Override Keycard | guardhouse desk | B1, B2, B3 at their own panels |
+| Groundskeeper's Key Ring | Pearl's Diner counter | one park padlock — which, the player finds out the hard way |
+| **Bolt Cutters** | Fire Station, Police district | **two town alley gates** *and* the Evidence Room locker |
+| Tire Iron | Kessler's Auto Repair, car on the ramp | shutters and hasps, never deadbolts |
+| Lineman's Keys | bucket truck outside the Telephone Exchange | exchange equipment room, and its roof access |
+
+Giving the Bolt Cutters two further uses is the change that does most work: a southwest side-trip
+now pays off in the middle of the grid and again out east.
+
+### The outskirts
+
+Five plots carry secondary locations that previously existed in canon with no position on the map:
+
+| plot | holds |
+|---|---|
+| **The Farm** | fenced paddocks, barn, the **Generator Fuel** drum — outside every district, so it belongs to nobody |
+| **Hillside Residential** | locked houses climbing toward the monastery; the game's one long walk |
+| **Riverside** | Riverside Apartments, the bus depot, River Road |
+| **Civic Complex** | Fire Station, Municipal Garage, City Courthouse |
+| **Campus Lane** | Medical Arts Building, Parking Structure, Student Housing |
+
+Most outskirt houses are **boarded, burnt or bricked** — visibly never opening, so nobody tries
+twice. A handful are locked and open later. A few are open with a stash or a note. A locked door is
+either plainly permanent or a shortcut you will earn; never ambiguous.
+
+### The Hargrove house
+
+Pearl's note sends her to the Hargrove family on Willow Street. The Fire Station dispatch board
+logs `11:52 PM — STRUCTURE FIRE, WILLOW ST — DISREGARD, MULTIPLE CASUALTY` the same night. The
+burnt frontage on Willow **is** that house.
+
+A player who read the note downtown and the board in the southwest can find the house in between
+and work out what happened to her, unprompted. Keep her body out of it — a diner apron in the yard
+and nothing else, consistent with how the game treats minor environmental deaths.
+
+### The Conglomerate on the grid
+
+It roams unpredictably, on no fixed route — but what it **owns** scales with crest count:
+
+| crests | territory |
+|---|---|
+| 1 | first sighting, at distance |
+| 2 | roams downtown; **baiting becomes possible** |
+| 3 | takes **Cedar between Heron and Raven** — the opening corridor, and the shared stem of all three gate routes |
+| 4 | owns blocks (1,1) and (2,1), forcing routes through buildings |
+| 5 | owns the square — the Circle and its four band blocks |
+
+Baiting answers a question `Creatures/Zombie_Conglomerate.md` leaves open, with three specific
+targets: the Main Street wreck, the Willow collapse, and the Kestrel/Chestnut quarantine barrier.
+Each has a safe alternative, so a failed bait costs time, never progress.
+
+At three crests the way off the hotel's own street becomes **Doyle's Tap** — deadbolted, key in
+Vance's Market on the same block, available as an ordinary optional stash long before that. Open it
+early and you walk through. Didn't, and you solve it now with the thing in the street behind you.
+
+### District scale
+
+All five district plots are drawn against the only building actually built. The hotel is
+3184 x 592 px and one facade row is 592, so four structures stacked with roads between them needs
+about 4000 px of depth. The plots were three times that and are now 41% of their former area.
+
+Our Lady of Solace is the exception at 6200 wide, because Monastery Road is a 6100 px road internal
+to the grounds.
+
+### The Monastery's load-bearing secondary
+
+`CANON.md` requires secondary locations to stay woven into their district's puzzle rather than
+being separate optional content. Four districts comply; the Monastery did not, with both its
+outlying locations optional lore.
+
+**The fourth bell clue is on a founder's gravestone at Hillside Cemetery.** The Chapel mural, the
+Library prayer book and the Cloister statue give three; the fourth is outside the walls.
