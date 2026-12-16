@@ -626,6 +626,22 @@ flowchart TD
   voice of a friend."
 - **The founding record** (the Reliquary) — Abbot Matthias Kane's 1887 chartering of the modern
   monastic order, per [`CANON.md`](../CANON.md)'s reconciliation note.
+
+  > **Kane's dissent (locked 2026-12-02 — read this chapter twice).** Chapter 3's Deep Registry
+  > contains a loose page in Kane's hand: he argued against the founders' programme at the first
+  > meeting and at every meeting after, on the grounds that *"the brothers did not seal the caves
+  > because they lacked instruments. They sealed them because they understood exactly what they
+  > had found, and they were better men than we are."* He was one voice of five. He lost, kept
+  > the record and the silence he had agreed to keep, and refused to call either of those
+  > innocence. See
+  > [`Scripts/Chapter_3_What_Was_Hidden.md`](../Scripts/Chapter_3_What_Was_Hidden.md), Scene 19.
+  >
+  > This recolours the whole district retroactively and should be felt here without being
+  > explained here: the sealed caves are the one founder's private penance, the order he
+  > chartered is the apparatus he was outvoted into maintaining, and the Faith Crest carries the
+  > name of the only man among the five who said no. **Nothing in this location's own documents
+  > should state it** — a player who reaches the Registry gets the second reading for free, and a
+  > player who does not should never feel they were told something and missed it.
 - **The oldest record — "A vein without end"** (the Sealed Passage / Old Caves) — the monastery's
   own account of Black Vein's first discovery beneath the ridge, and its warning that the
   formation continues far deeper than anyone has ever mapped.

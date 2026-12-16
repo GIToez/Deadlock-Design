@@ -82,7 +82,38 @@ he's carrying, regardless of which four he still needs:
   something he's choosing to do.
 - **5 crests — Acceptance.** He understands, walking back to Memorial Park, that he's now
   voluntarily walking toward the source of all of it — the emotional groundwork for his one-sided
-  message to Sarah at the start of Chapter 3.
+  message to Sarah, sent from inside the facility once it has told him what he is carrying
+  (`CANON.md`, amended 2026-12-02 — this previously read "at the start of Chapter 3," which
+  contradicted line 96 of this same file).
+
+## Why He Keeps Going
+
+**Sarah is the reason, and she is the only one.** Jim has no stake in Ravenwood, no duty to it,
+and no illusion that he is equipped for it. He is a middle-aged field engineer who stopped for the
+night. What keeps him moving through a town that is killing everyone in it is that there is
+somebody asleep somewhere else who is expecting him home.
+
+This is not sentiment laid over the top of the character; it is the engine, and three things in
+the game run off it.
+
+- **The unsent texts are the expression of it** (see [`CANON.md`](../CANON.md) → "Major Character
+  Relationships"). Each one is him insisting there is a tomorrow to get to. The thread's real arc
+  is not that it gets sadder — it is the point at which **he stops writing "home tomorrow" and
+  never writes it again.** Nobody should name that moment; the player will feel it.
+- **It is what makes the ending cost something.** He stays at the vein face and holds the purge
+  open *because* of her, not in spite of her: the burn stops it reaching further than the town,
+  and further than the town is where she is asleep. *Don't come* and holding the sequence are the
+  same act for the same reason. He does not choose dying over her — he chooses her over his own
+  survival, with every reason to climb back up the stairs and a clear way to do it.
+- **It is why the field assay gives duration and never prognosis.** If the player can conclude he
+  was dying regardless, he is spending a life already spent and the ending is a formality. He has
+  to have something to lose at the moment he decides not to keep it.
+
+**No dream sequences or flashbacks** (decided 2026-12-02). They were proposed and rejected: they
+would take the pressure off the horror, they fight the close top-down camera, and they externalise
+exactly what this character keeps interior. Sarah is carried by the texts he writes, the photo in
+his wallet, and the two phone calls in Chapter 1 where the player actually sees her face — not by
+showing the player his interior life.
 
 **This should show up as Jim saying less, not more, as the count rises** — the opposite of how the
 original Chapter 2 scripts currently use him (see [`STORY_NOTES.md`](../STORY_NOTES.md) → "Chapter

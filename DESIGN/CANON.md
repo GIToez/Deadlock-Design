@@ -123,9 +123,31 @@ The collapse of Ravenwood is tied to an outbreak connected to **Vanguard BioSyst
 **"Project Ashen."** The mutagen/infectious agent is named **Black Vein**. Ravenwood and Vanguard
 share the same five founders (see "The Founders & the Five Crests" below) — the town was not an
 incidental host; it was built by the same people who built Vanguard, and the underground facility
-beneath Memorial Park was constructed at the same time as the town itself (1887). The exact
-mechanism of the outbreak (how containment failed, why it happened now) is not yet established —
-see [`STORY_NOTES.md`](STORY_NOTES.md).
+beneath Memorial Park was constructed at the same time as the town itself (1887). 
+
+**Project Ashen did not begin as a weapon; it became one.** The 1887 founders' goal was
+*controlled adaptation* — the monastery's documented effects (wounds that close, bone that comes
+back harder, survivable mortal injury) without the cognitive collapse that always came with them.
+They failed at it for over a century, and the archive beneath Memorial Park is that failure logged
+in a steady administrative hand. By the time Vanguard was a company rather than five men, the
+failures had been reappraised as the asset: a subject who survives catastrophic injury, feels
+nothing, does not stop, and can be produced from any healthy adult in days is a deployable one, if
+you stop caring what happens to the person. From roughly the 1968 Steelgate excavation onward the
+facility runs two programmes side by side — **ADAPTATION**, the founders' original work, maintained
+almost sentimentally, and **DEPLOYMENT**, which is what the money is actually for. The V-CASE
+pipeline exists to feed DEPLOYMENT.
+
+**How containment failed, and why that night.** Vanguard tunnelled from the Foundry side to bypass
+the monks' seal (above), and what that seal had held shut was the one point where the deep vein
+network met open air. Three days of storm then drove water into the network at the ridge with
+nowhere to go but through, pushing vein-saturated air up through every fracture in the valley —
+into basements, drains, wells and ventilation. **There is no patient zero in the usual sense: the
+mountain exhaled, and the storm is why.** The same storm that forced Jim off Highway 13 is the
+reason there was anything in Ravenwood to be forced into.
+
+*(Both locked 2026-12-02, replacing "not yet established." Full treatment:
+[`Locations/Vanguard_Facility.md`](Locations/Vanguard_Facility.md) and
+[`Scripts/Chapter_3_What_Was_Hidden.md`](Scripts/Chapter_3_What_Was_Hidden.md).)*
 
 **Black Vein is a natural formation, not something Vanguard manufactured or imported.** It runs
 through the natural cave system beneath the mountains
@@ -168,9 +190,36 @@ above; it means Vanguard's culpability isn't "made an unforeseeable scientific d
   drive and at the hotel parking lot — after that, **Deadlock Protocol cuts all external
   communication in and out of Ravenwood**, and there is no contact between them for the rest of
   the game. The whole game takes place over one night; Sarah is asleep for most of it, unaware.
-- Late in the game, before descending into the underground facility (Chapter 3), Jim finds a way
-  to send **one outbound message** to Sarah — one-sided, he doesn't know if it gets through. He
-  sends it anyway.
+  **She is also Jim's entire reason for continuing** — see
+  [`Characters/Jim_Mercer.md`](Characters/Jim_Mercer.md) → "Why He Keeps Going," which constrains
+  how the ending is allowed to work.
+- **No contact becomes no *exchange*** (amended 2026-12-02). Nothing Jim sends during the night
+  reaches her, and nothing reaches him in return, with one exception: a single ordinary message
+  Sarah sent before she went to sleep — a goodnight, hours stale — which was stuck in the network
+  when Deadlock cut the town and is delivered the moment Jim connects to Vanguard's uplink in
+  Chapter 3. He reads it before he writes his own, which means his last message is an answer to a
+  goodnight rather than a final transmission. It is the only thing he receives all night.
+- **The unsent messages are pending, not lost, and they all deliver at the end.** When the uplink
+  carries his final message out it also flushes the queue, so Sarah receives the entire night at
+  once, in order, timestamped hours old — every failed attempt the player watched, ending on the
+  one telling her not to come. She is reading history and knows it. This is the Epilogue's engine.
+- **No dream sequences or flashbacks anywhere in the game** (decided 2026-12-02). Sarah is carried
+  by the texts, the photo, and the Chapter 1 phone calls.
+- **Jim tries to text Sarah all night and none of them send.** Deadlock Protocol cut the town's
+  service before he woke, so every attempt fails the same way and joins a stack of unsent
+  messages on his phone, readable at any time. The first is written from the edge of the bed in
+  Room 104 before he sleeps. They are the only continuous thread of her presence in the game.
+- Late in the game, **inside** the underground facility (Chapter 3) and **after** the screening
+  arch has told him he is exposed, Jim reaches Vanguard's own hardened uplink — the one line
+  Deadlock never cut, because Deadlock is Vanguard's — and sends **one outbound message** to
+  Sarah. One-sided, no delivery confirmation, he doesn't know if it gets through. He sends it
+  anyway. It is the only message of the entire night that leaves Ravenwood, and it is the one
+  telling her not to come.
+  *(Amended 2026-12-02. This line previously read "before descending into the underground
+  facility," which conflicted with `MASTER_STORY.md` and with `Characters/Jim_Mercer.md`'s own
+  two statements. Resolved in favour of underground-and-after: a surface send raises "why not
+  earlier" against the comms blackout, and the message means something categorically different
+  once he knows what he is carrying.)*
 - Sarah arrives in Ravenwood days later, looking for Jim — this is the game's **Epilogue** and a
   sequel hook (the intended sequel would be played from Sarah's perspective).
 
@@ -180,7 +229,8 @@ The story is told in three chapters plus an epilogue:
 
 1. **Chapter 1 — One Night Only.** The Ravenwood Hotel. Opens on Highway 13; closes on Jim
    stepping through the hotel's north courtyard gate onto the street.
-2. **Chapter 2 — Ravenwood.** The city. Jim crosses the street into Memorial Park (the permanent
+2. **Chapter 2 — Ravenwood.** The city. Jim follows the trail from the courtyard gate east along
+   Cedar and north up Raven into Memorial Park (the permanent
    safe hub), then explores five open-order districts recovering five founders' emblems. Closes
    on all five emblems being returned to the Founders Memorial statue, the water basin draining,
    and a hidden staircase being revealed.
@@ -200,7 +250,7 @@ hotel-chapter detail.
 - **[Memorial Park](Locations/Memorial_Park.md)** (est. 1891 per its own archway; the central
   Founders Memorial statue is dated 1887 — an intentionally minor, unreconciled date gap between
   the statue and the park's formal establishment; see [`STORY_NOTES.md`](STORY_NOTES.md) if it ever
-  needs resolving) is Ravenwood's central hub, reached directly across the street from the
+  needs resolving) is Ravenwood's central hub, reached a block north and a block east of the
   [Ravenwood Hotel](Locations/Ravenwood_Hotel.md).
 - At its center stands the **Founders Memorial**: a ~10-foot bronze female civic statue holding a
   large circular medallion-plaque, divided into a small central **five-sided pentagon hub**
@@ -264,7 +314,7 @@ hotel-chapter detail.
 
 ## VERN Terminals
 
-**VERN** = *Vanguard Emergency Response Node*. VERN terminals are a **city-wide save-point
+**VERN** = *Vanguard Emergency Response Network*. VERN terminals are a **city-wide save-point
 network** found throughout Ravenwood (not hotel-specific) — the game's only save mechanic. They
 are part of pre-existing Ravenwood emergency infrastructure, which itself is a subtle, unexplained
 early hint that Vanguard's reach into the town predates the outbreak.

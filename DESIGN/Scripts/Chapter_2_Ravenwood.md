@@ -18,85 +18,76 @@
 
 ---
 
+> **Perspective rule for this chapter.** The game is 2.5D, three-quarter top-down, camera close
+> to the player — about half the hotel lobby on screen — and it never moves off him. There are no
+> close-ups and no cutaway angles. So: anything the script says Jim sees has to be **readable from
+> above at sprite scale** — shapes, lights, silhouettes, things on the ground. Fine detail lives in
+> one of two places only: **document text**, which the game puts on screen full-size, or an
+> **inventory item**, which the player can turn over in the item view. Nothing is described that
+> would need the camera to come down to Jim's eyeline. If a beat only works in close-up, it is the
+> wrong beat and it gets replaced by one that works from the ceiling.
+
 ## SCENE 1 — NORTH COURTYARD GATE / STREET ENTRY
 
-Jim steps through the north courtyard gate. The hotel wall falls away behind him. For the first
-time since arriving in Ravenwood: he is outside. The storm has not let up. Rain hammers the empty
-street ahead. Emergency lighting from somewhere deeper in the city throws pale red across the wet
-pavement.
+The gate swings in against the wall and stays there. Jim steps through it onto Cedar Street.
 
-*SFX: heavy rain; distant sirens — multiple, not close; wind through power lines overhead;
-something burning somewhere to the east — low crackling; a car alarm cycling weakly in the
-distance before dying.*
+Behind him the courtyard wall runs east and west and ends in the dark both ways. Ahead, the road.
+Rain coming down hard enough to stand up off the asphalt in a low white haze. No cars moving. No
+lit windows on the block. A long way off, under the rain, a siren is running with nothing to run
+from.
 
-Jim stops just outside the gate. Takes it in. The street runs east to west in front of him.
+*SFX: heavy rain, continuous; wind in power lines overhead; a siren two or three blocks out,
+steady, not approaching. No traffic at all — the absence should be audible. This is a town centre
+and nothing in it is moving.*
 
-At his feet, right at the threshold of the gate — a dark stain smears across the wet pavement,
-thinning under the rain but not gone yet. Not his. It leads away from the hotel wall, roughly
-parallel to the direction he needs to go, and disappears into the dark ahead. Jim looks at it a
-second longer than he means to.
+At the threshold, the water coming off the kerb is the wrong colour. It thins as it goes and it
+does not stop: out of the courtyard behind him, across the pavement, right at the kerb, and away
+east down the gutter.
 
-> **JIM:** *"...Okay."*
+*Player control begins here. No line from Jim and no camera move onto the trail — at this angle it
+simply reads as the one thing on the street going anywhere, and the player follows it or doesn't.*
 
-He doesn't say anything else about it. He starts walking, and without quite deciding to, he starts
-following it.
+**West**, out of town: a traffic barrier dragged half across Cedar, cones scattered off it into
+the road. Past it, steel bollards stand raised across the full width of the carriageway.
 
-To his left: a row of parked vehicles sits abandoned along the curb. One has its doors hanging
-open. A purse lies in the gutter beside it — contents scattered across the wet asphalt.
+**East**, the way the gutter runs: cars parked along the kerb, one with its driver's door hanging
+open and the dome light still burning. A handbag in the gutter with its contents out across the
+asphalt — purse, keys, a hairbrush, a single child's shoe, spread over four or five feet of wet
+road in the shape of something dropped at a run.
 
-To his right: a traffic barrier has been partially dragged across the road. Orange cones surround
-it. A police flashlight lies on the ground nearby — still on — rolling slowly in the wind against
-the curb.
-
-Ahead: the street runs straight for approximately half a block before the entrance to Memorial
-Park becomes visible through the rain. Iron fence posts. A stone archway. A gate standing open.
-
-> **JIM:** *"…Whole town's gone."*
-
-*Player control — linear. The player can move forward only; the street to the east and west is
-currently blocked by raised emergency bollards (see below) and inaccessible. On return visits,
-once the bollards are lowered, the street opens in both directions.*
+Where Cedar meets the next cross street, **Raven Street** runs away north, and the park railings
+start at the corner.
 
 ---
 
-## SCENE 2 — STREET DETAILS
+## SCENE 2 — CEDAR STREET
 
-![Street Crossing / Memorial Park Entrance — room concept](../Assets/Reference/memorial_park_street_crossing_concept.png)
+### Optional interaction — the spilled handbag
 
-*AI-generated room concept, for visual reference — see [`Locations/Memorial_Park.md`](../Locations/Memorial_Park.md) for the full room writeup.*
+*Interaction prompt: [EXAMINE]*
 
-As Jim crosses the street toward the park entrance:
+Jim crouches over it. The shoe is the only thing he picks up, and he puts it back down.
 
-### Optional interaction — abandoned vehicle
+*No item, no document, nothing gained. The scene is the spread of objects on the road, which the
+player can already see from above, and the one beat of Jim handling the smallest of them.*
 
-Jim passes the open-doored car along the curb.
+### Optional interaction — the police flashlight
 
-*Interaction prompt: [EXAMINE VEHICLE]*
+Against the kerb by the barrier, still lit, rolling a few degrees each way in the wind. The beam
+is thrown sideways into the gutter and lights nothing.
 
-Inside: a child's stuffed animal sits on the back seat. A cracked phone lies face-down on the
-passenger floor. Jim tries the phone. Dead.
-
-> **JIM:** *"Come on."*
-
-He sets it back down.
-
-### Optional interaction — police flashlight
-
-Jim already has his own clipped to his belt, but he checks this one anyway — cracked lens,
-still lit, rolling in slow half-circles against the curb. He pockets the batteries and leaves the
-rest.
+Jim has carried his own on his belt for twenty years. He takes the cells and leaves the body where
+it is.
 
 *Interaction prompt: [TAKE BATTERIES]*
 
 *ITEM ACQUIRED: FLASHLIGHT BATTERIES*
 
-> **JIM:** *"Can always use more of these."*
+### Optional interaction — the road closure notice
 
-### Optional interaction — traffic barrier / bollard notice
+Laminated, zip-tied to the barrier frame at four corners.
 
-*Interaction prompt: [EXAMINE BARRIER]*
-
-A laminated notice has been zip-tied to the barrier frame. Barely readable through the rain.
+*Interaction prompt: [READ NOTICE]*
 
 > **RAVENWOOD EMERGENCY MANAGEMENT**
 >
@@ -105,231 +96,302 @@ A laminated notice has been zip-tied to the barrier frame. Barely readable throu
 > By order of Ravenwood PD and County Emergency Services — all civilian foot and vehicle traffic
 > is restricted beyond this point until further notice.
 >
-> Deadlock Protocol is in effect.
+> **DEADLOCK PROTOCOL IS IN EFFECT.**
 >
-> Comply with all officer instructions immediately.
->
-> Failure to comply may result in detention.
+> Comply with all officer instructions immediately. Failure to comply may result in detention.
 >
 > This is not a drill.
 
-Jim lowers his eyes from the notice. Looks up at the empty street ahead.
+> **JIM:** *"Who laminates a thing like this ahead of time."*
 
-> **JIM:** *"Sure."*
+*Design note: his first line of the chapter, and it is not about the dead, the rain, or Cindy. It
+is about procurement — somebody had a stack of these made up in advance, with a box of zip ties
+and an order to put them out in. He reads infrastructure for a living and he gets to the planning
+before the player does. The notice carries it because document text is one of the two things this
+camera can show at full size.*
 
-### The bollards themselves
+### The bollards
 
-Heavy retractable steel bollards are raised on both sides of the street, roughly twenty feet from
-the park entrance in each direction — eight to ten posts sitting flush against each other, blocking
-the full road width. A small weatherproof control panel is mounted beside each line.
+Three lines, closing the block: **Cedar west of the hotel**, **Cedar east of the Raven junction**,
+and **Raven south of Cedar**. Eight to ten posts a line, steel, risen flush against each other
+across the full road width. From above they read as what they are — not a barricade thrown up in a
+hurry but municipal equipment, installed, maintained and keyed.
 
-*Interaction prompt: [EXAMINE BOLLARDS]*
+A control panel is bolted beside each line, and **each line answers only to its own panel.**
 
-> **JIM:** *"Emergency lockdown barriers. Someone raised these on purpose."*
+*Interaction prompt: [USE PANEL]*
 
-He tries the control panel immediately.
+> **PANEL:** RAVENWOOD EMERGENCY MANAGEMENT · BOLLARD SYSTEM · SECTOR 4 · **RAISED** ·
+> AUTHORIZATION REQUIRED
 
-> **PANEL DISPLAY:** RAVENWOOD EMERGENCY MANAGEMENT — BOLLARD SYSTEM — ACTIVE — AUTHORIZATION
-> REQUIRED
+> **JIM:** *"Keyed. Somebody put these up from a desk."*
 
-Locked. Jim can't lower them yet. The park entrance directly ahead is the only way forward.
+*Design note on the west line. It is the one the player will remember, because it is the only
+barrier pointing somewhere he can see: Cedar runs west out of downtown toward the Police Station,
+and from this corner the road is visible most of the way. He is not being funnelled down a
+corridor he never noticed — he is being turned around at a road he can see the length of.*
+
+*Player control — one corridor: east along Cedar, north up Raven. On return visits each line is
+lowered at its own panel, so the city opens junction by junction rather than all at once.*
 
 ---
 
-## SCENE 3 — FIRST INFECTED ON THE STREET
+## SCENE 3 — RAVEN STREET
 
-Halfway across the street: movement. A lone infected stumbles out from the gap between two parked
-vehicles approximately thirty feet ahead. It does not immediately notice Jim. It moves
-erratically — listing sideways — head rolling — wrong in the way they are all wrong. Then it stops.
-Turns slowly toward Jim. It sees him.
+Jim turns north up Raven. Park railings the length of the block on his left, and the gutter
+running north with him.
+
+Partway up: movement between two parked cars ahead. A man — was a man — comes out into the road
+sideways, one shoulder leading, the head not tracking with the body. It gets most of the way
+across before it registers him, and stops.
+
+*The game's first confirmed on-screen standard shambler — see [`CANON.md`](../CANON.md). At this
+camera the read is entirely in the walk cycle: the silhouette has to be wrong from above, before
+the player is close enough for anything else to be legible.*
 
 *The player's options:*
 
-- **[AVOID]** — Jim moves quietly along the far side of the parked cars toward the park gate — the
-  infected loses him in the rain.
-- **[ENGAGE]** — combat begins — the infected is a **standard shambler**, manageable alone.
+- **[AVOID]** — the far side of the parked cars, and the rain does the rest.
+- **[ENGAGE]** — combat. A standard shambler, alone, and survivable alone.
 
-*Either path leads to the park entrance. The choice is the player's.*
+*Either way, north. The game does not comment on which was chosen.*
 
-> *Design note: this is the game's first confirmed on-screen depiction of a standard "shambler"
-> infected — see [`CANON.md`](../CANON.md).*
+### The robe
 
-The trail thins as it goes — rain doing what rain does to anything it's given enough time
-with — and by now it's little more than scattered dark spots, easy to miss if Jim wasn't already
-looking for them. It doesn't lead to the park gate. It goes wide of the archway, angling off toward
-a stretch of low hedges along the outer fence line, and stops.
+The trail does not go to the park gate.
 
-There, half-flattened into the wet grass — a robe. Hotel-issue, pale, soaked through and gone
-heavy with rain. Torn open down one side, the fabric pulled rather than cut, like something forced
-its way out of it or forced its way in. Empty.
+Twenty feet short of it, it leaves the gutter, crosses the verge, and ends in the low hedge along
+the outside of the railings — where there is a pale shape in the dark of the hedge, big enough to
+read from the path.
 
-Jim crouches beside it. Doesn't touch it, not at first.
+Hotel-issue. Cream, gone grey and heavy with the rain. Torn open down one side. Nothing in it.
 
-> **JIM:** *"...Cindy."*
+*Interaction prompt: [EXAMINE]*
 
-He says it quietly — not a question, not really an announcement either. More like confirming
-something to himself that he already suspected the moment he saw the color of it. No body. No
-trail continuing past this point — whatever went this way either doubled back toward the street or
-stopped needing the ground under it. Jim stays crouched there a beat longer than the rain gives
-him any reason to.
+Jim goes down on one knee beside it and does not touch it.
 
-> **JIM:** *"I'm sorry."*
+> **JIM:** *"Cindy."*
 
-He doesn't know what exactly he's apologizing for. He stands up anyway, leaves the robe where it
-is, and looks toward the park gate a few dozen feet ahead.
+*No second line. He stays down a beat past what the rain gives him any reason for, then stands and
+goes on to the gate.*
 
-> *Design/story note: this deliberately does NOT resolve Cindy Sweets' fate — see
-> [`CANON.md`](../CANON.md) and [`STORY_NOTES.md`](../STORY_NOTES.md), where it remains an
-> explicitly open question. This is an escalation of dread, not a resolution: confirmation that
-> whatever took her came this way, with no body and no further trail to say what happened after.
-> The robe is identifiable as hers by design — hotel-issue, matching both her Scene 14
-> characterization and the Scene 29 abduction in
-> [`Chapter_1_One_Night_Only.md`](Chapter_1_One_Night_Only.md) — but nothing here should be read as
-> confirming she's dead, alive, or turned.*
+*No body, no shoes, and the trail does not come out the far side of the hedge or go back to the
+road. All of that is in the room — the hedge line is clean in both directions and the player can
+see it from where Jim is kneeling. Nothing has to be narrated about it.*
+
+> *Design/story note: this does NOT resolve Cindy Sweets' fate — see [`CANON.md`](../CANON.md) and
+> [`STORY_NOTES.md`](../STORY_NOTES.md), where it stays open. Escalation, not resolution. The robe
+> reads as hers on sight — hotel-issue, matching her Chapter 1 Scene 29 abduction and her Room 106
+> characterization — and nothing in the scene says dead, alive, or turned.*
 
 ---
 
-## SCENE 4 — MEMORIAL PARK — SOUTH GATE ARRIVAL
+## SCENE 4 — MEMORIAL PARK — SOUTH GATE
 
-Jim reaches the south gate of Memorial Park. The iron gate stands open. The stone archway above
-bears carved lettering — weathered but readable: **MEMORIAL PARK — EST. 1891.** Jim steps through
-the archway. The park spreads out ahead of him.
+The south gate stands open. Iron, folded back against its post and rusted into that position long
+before tonight — it has not been closed in years.
 
-*SFX: rain on stone pathways; wind through mature trees; distant thunder rolling across the ridge;
-the city sounds beginning to muffle behind the park fence.*
+The arch over it is cut stone. The lettering across it has weathered down to shadow:
+**MEMORIAL PARK · EST. 1891.**
 
-The park is large. Dark. Lit only by: intermittent lightning; a handful of path lights still
-running on emergency power — dim amber along the walking paths; the faint red glow of the city
-emergency lighting bleeding over the fence line.
+Jim goes through.
 
-Ahead through the rain: the walking path leads deeper into the park. In the far distance — barely
-visible through the trees and the storm — the silhouette of the statue at the park's center. Jim
-does not approach it yet.
+*SFX: the city thins out within a few steps — the siren drops away, the rain changes note from
+asphalt to stone and leaf litter, wind moves in mature trees overhead. The quiet is not relief. It
+is a different volume of the same night.*
+
+Inside, the ground opens out. Path lights are still up on emergency power — amber, spaced wide,
+most of them dead — and three paths run off into the dark from the gate. The lit ones go north and
+curve out of sight behind the treeline.
+
+He cannot see the far side of the park from here, and nothing tells him yet what the paths are
+going to.
+
+> *Design note: the Founders Memorial is NOT visible on arrival. The old draft had its silhouette
+> through the trees from the gate, which this camera cannot do — at three-quarter top-down with
+> the view this close, anything past the next treeline is off screen. The statue is learned about
+> from the park map on the guardhouse corkboard (Scene 10) and then walked to, which is better
+> anyway: the player is told the park has a centre before being shown it.*
 
 ---
 
-## SCENE 5 — FIRST LOOK INSIDE THE PARK
+## SCENE 5 — INSIDE THE PARK
 
-*Player control returns.*
+*Player control.*
 
-Jim stands just inside the south gate. The park is immediately wrong. Not chaos — not the hotel
-lobby — not the street. Something quieter than that. The kind of wrong that comes from a place
-that should have people in it being completely empty. Benches sit vacant along the paths. A coffee
-cup has been knocked from one bench onto the stone path — the contents long washed away by rain.
-An umbrella lies abandoned near the central fountain — turned inside out by the wind. The amber
-path lights flicker softly overhead.
+The park is not wrecked. That is the thing about it. The street outside is cars left open and a
+handbag emptied across the road; in here a coffee cup has gone over on a bench and nobody picked
+it up, and an umbrella is lying on the grass where the wind put it. Everything else is where the
+groundskeeper left it. It reads, from above, as a place that was simply walked out of.
 
-Then: movement. Two infected visible from Jim's position near the gate. One moves slowly along the
-western path near the fence line. One crouches near an overturned park bench midway up the
-central path — its back to Jim. Neither has noticed him yet.
+Railings all the way round, iron, head height. Paths. Mature trees. A low brick guardhouse just
+inside the south gate with its light on. Benches. Beds. Somewhere north, past the treeline, the
+paths converge on something the player cannot see yet.
+
+Four shapes are moving in it.
 
 ---
 
 ## SCENE 6 — CLEARING THE PARK
 
-Total infected in the park on arrival: **FOUR.**
+Total infected in the park on arrival: **FOUR.** Three in the open, one shut in.
 
-- One along the western fence path.
-- One crouching near the central path bench.
-- One near the base of the large oak tree northeast of the guardhouse.
-- One inside the guardhouse itself — visible through the window — moving slowly.
+- One on the west path, walking the fence line end to end, turning at each end. It has been doing
+  this a while.
+- One crouched over something beside an overturned bench on the central path, back to the gate.
+- One under the big oak northeast of the guardhouse, standing still, facing the tree.
+- One **inside the guardhouse**, which the player does not see.
 
-*The player may approach and handle them in any order. No reinforcements — the fence is intact
-and the remaining three gates are locked from the outside.*
+*Handle them in any order. No reinforcements and nothing comes in from outside: the railings are
+intact and the other three gates are chained. The park is a fixed problem with a known number of
+pieces in it — the first time since the hotel that Jim can count what he is dealing with, and that
+is what later makes it the safe room.*
 
-Once all four are dealt with: the park is secure.
+### The guardhouse
 
-### The guardhouse infected
-
-The infected inside the guardhouse requires the player to open the guardhouse door to engage.
+The window is lit and the door is shut. Nothing is visible through the glass from out here — at
+this angle the player sees the roof and a lit window, and that is all.
 
 *Interaction prompt: [OPEN DOOR]*
 
-The door swings inward. The infected turns immediately. Close quarters. The guardhouse interior is
-tight — a desk, a chair, a filing cabinet, the VERN terminal on the wall. The infected is dealt
-with in the confined space.
+It is on him before the door finishes swinging. One room, a desk in the middle of it, no space to
+back up and nowhere to circle. Whatever the player has been doing in the open does not work here.
 
-After: Jim stands in the guardhouse doorway. Breathing. Listening. Rain on the roof. Wind through
-the trees outside. Nothing else moving.
+*Design note: the first forced close-quarters fight of the chapter, and deliberately in the one
+building the player has been told is safe. The room is roughly three by four metres with a desk
+in it — the fight is about the furniture, not the enemy.*
 
-> **JIM:** *"Alright."*
-
-He steps fully inside. Pulls the guardhouse door shut behind him.
-
----
-
-## SCENE 7 — SECURING THE SOUTH GATE
-
-After clearing the park:
-
-*Interaction prompt (near the south gate): [SECURE GATE]*
-
-Jim finds a heavy sliding bolt mechanism on the inside of the south gate frame. He drives it home.
-**CLUNK.** The gate is now secured from the inside.
-
-> **JIM:** *"That's something at least."*
-
-*The south gate can still be opened from the inside by Jim at any time, but nothing is getting in
-from the outside without force.*
+Afterwards Jim pulls the door shut behind him and stands with his back against it until the
+breathing settles. No line.
 
 ---
 
-## SCENE 8 — GUARDHOUSE INTERIOR
+## SCENE 7 — THE OTHER THREE GATES
+
+The park has a gate on each side. Jim came in the south one. The player can walk the railings to
+the other three and should be encouraged to — each is a clear sightline out at a part of the city
+he cannot get to yet.
+
+| Gate | Looks out on |
+|---|---|
+| **North** | Memorial Circle, and Raven Street running on north toward Birch and the Monastery road |
+| **East** | The Circle and Main Street east — the Hospital and Academy roads are somewhere down there |
+| **West** | The Circle and Main Street west, toward the Refinery road |
+
+*Interaction prompt at each: [EXAMINE GATE]*
+
+Each one is chained shut, and the chain and padlock are on the **street side** of the bars — a
+foot past the railings, in plain view, out of reach. No lock to pick and nothing to cut. Somebody
+closed these from outside and walked away.
+
+> **JIM:** *"Locked from the street. All three."*
+
+*One line, at whichever gate the player reaches first; the other two are silent. This is the beat
+that sets the chapter's shape — the park is the centre of the city and every way out of it except
+the one he came in by was shut by somebody else. He is not locked in. He is being kept to a route.*
+
+*Design note: this is the whole reason the locks are on the far side. **Each of these three opens
+permanently the first time Jim reaches its street side**, and he can only do that by leaving by
+the south gate, crossing a piece of the city, and coming back at it from behind. After that it is
+a two-way shortcut for the rest of the game, and the park stops being a place he walks to and
+becomes the place he walks through.*
+
+*Two systems, and they do different jobs. The **bollards** are the city's locks — municipal, keyed,
+and opened at a panel with the keycard, one junction at a time. The **gates** are nobody's locks:
+a chain somebody put on from the street and left. The keycard does nothing to them. They open
+because Jim got round to the other side, which is the only way any of them ever opens.*
+
+*The three do not open the same way. **East** opens by being reached, and teaches the rule for
+free. **West** opens with the groundskeeper's keys, which are on the counter in Pearl's Diner
+along with the man who chained all three gates and never came back. **North** is a combination
+padlock and the number is in the Parks office at City Hall. See
+[`Locations/Ravenwood_City_Blueprint.md`](../Locations/Ravenwood_City_Blueprint.md) → "The three
+gate routes".*
+
+---
+
+## SCENE 8 — SECURING THE SOUTH GATE
+
+*Interaction prompt (south gate, after the park is clear): [SECURE GATE]*
+
+A sliding bolt on the inside of the frame, stiff with rust and disuse. Jim drives it home with the
+heel of his hand. **CLUNK.**
+
+*Jim can draw it back and go out whenever he likes. Nothing is coming in without force. This is
+the moment Memorial Park becomes the permanent safe hub, and it is the player who does it rather
+than a cutscene — the one thing in the chapter he closes behind himself.*
+
+---
+
+## SCENE 9 — THE GUARDHOUSE
 
 ![Guardhouse Interior — room concept](../Assets/Reference/memorial_park_guardhouse_concept.png)
 
 *AI-generated room concept, for visual reference — see [`Locations/Memorial_Park.md`](../Locations/Memorial_Park.md) for the full room writeup.*
 
-The guardhouse is small. A single room barely large enough for two people. Contains:
+One room, barely enough for two people standing.
 
-- wooden desk — scarred with years of use
-- swivel chair
-- filing cabinet — two drawers
-- wall-mounted VERN terminal — screen dark — awaiting activation
-- large metal inventory chest bolted to the floor beside the desk
-- corkboard above the desk covered in papers — maintenance schedules, park maps, handwritten notes
-- small window overlooking the south gate and the street beyond
-- battery-powered emergency lantern on the desk — still burning — low
-- a **Ravenwood Emergency Management keycard** — sitting on the desk beside the lantern
+- a scarred wooden desk, a swivel chair, a two-drawer filing cabinet
+- a wall-mounted **VERN terminal**, screen dark
+- a metal **inventory chest** bolted to the floor beside the desk
+- a **corkboard** over the desk, layered with paper
+- a window onto the south gate and the street
+- a battery lantern on the desk, still burning, and nearly out
+- a **keycard** on the desk beside it
 
-The room smells of old paper and rain. It feels safe. Temporarily. *The player should recognize
-this feeling from Room 104. That same false permanence.*
+*The lantern is the detail that matters. It is a battery unit left running, and it is down to the
+last of itself — so somebody was in this room recently enough that it has not died yet, and did
+not turn it off on their way out. Nothing says what happened to them. Build the room so the
+lantern is the brightest thing in it.*
 
-### Optional interaction — keycard
+### The keycard
 
 *Interaction prompt: [TAKE KEYCARD]*
 
-Jim picks it up. A small laminated card — orange and white — the Ravenwood Emergency Management
-seal on the front. Printed below the seal:
-
-> STREET INFRASTRUCTURE OVERRIDE
->
-> SECTOR 4 — MEMORIAL PARK PERIMETER
-
 *ITEM ACQUIRED: BOLLARD OVERRIDE KEYCARD*
 
-> **JIM:** *"Handy."*
+*No line. He has read the panels already and he knows exactly what this is; the player does too.
+Examining it in the inventory shows the face of the card in full — orange and white, the Ravenwood
+Emergency Management seal, and under it:* **STREET INFRASTRUCTURE OVERRIDE / SECTOR 4 — MEMORIAL
+PARK PERIMETER.** *The item view is the right place for it, being one of the two things this
+camera can show at full size.*
+
+### The street map
+
+Pinned to the corkboard, a municipal street map of Ravenwood — the kind printed for a visitor
+board, folded wrong and pinned through the fold.
+
+*Interaction prompt: [TAKE MAP]*
+
+*ITEM ACQUIRED: RAVENWOOD STREET MAP*
+
+**This is the item that turns on the town view of the in-game map.** Before it, the map screen
+knows the hotel and the ground Jim has walked; after it, the whole street grid is drawn — every
+street named, the park, the districts — with what he has actually walked inked in over the top of
+it. The city he has not seen is on there from this moment, as a thing printed by the council, and
+the game never has to explain how he knows the layout.
+
+> **JIM:** *"Okay. That's the whole town."*
+
+*His one line in the guardhouse, and it is the chapter's first look forward rather than back.*
 
 ---
 
-## SCENE 9 — VERN TERMINAL ACTIVATION
+## SCENE 9A — VERN TERMINAL
 
 *Interaction prompt: [ACTIVATE VERN]*
 
-The terminal flickers to life.
+> **VERN:** VANGUARD EMERGENCY RESPONSE NODE · MEMORIAL PARK — TERMINAL 02 · RAVENWOOD MUNICIPAL
+> NETWORK · DEADLOCK PROTOCOL: ACTIVE · EXTERNAL COMMUNICATIONS: OFFLINE · LOCAL NETWORK: PARTIAL
 
-> **VERN:** VANGUARD EMERGENCY RESPONSE NODE / MEMORIAL PARK — TERMINAL 02 / RAVENWOOD MUNICIPAL
-> NETWORK / DEADLOCK PROTOCOL: ACTIVE / EXTERNAL COMMUNICATIONS: OFFLINE / LOCAL NETWORK: PARTIAL
-
-*Save functionality unlocked. Inventory chest unlocked simultaneously.*
-
-Jim looks at the terminal for a moment.
+*Save unlocked. The inventory chest unlocks with it.*
 
 > **JIM:** *"Terminal 02."*
 
-He glances back toward the hotel direction through the small window.
-
-> **JIM:** *"Wonder what Terminal 01 was."*
+*He says the number, not the rest of it, and the game does not explain why. He has spent his
+working life on networks: a node numbered 02 is a node with a 01 somewhere, and "local network:
+partial" means the rest of them are still out there answering. Nobody tells the player this. The
+line is there to be understood later.*
 
 ---
 
@@ -576,8 +638,8 @@ Jim turns away from the statue. Walks back along the central path toward the gua
 south gate. The park is quiet behind him. The statue remains at the center of it — patient — the
 way something built to last is patient.
 
-Jim reaches the south gate. Looks out through the iron bars at the street beyond. The bollards on
-both sides still raised. He takes the keycard from his pocket. Looks at it briefly. Then looks east
+Jim reaches the south gate. Looks out through the iron bars at Raven Street beyond. The line
+across it still raised. He takes the keycard from his pocket. Looks at it briefly. Then looks east
 along the street toward the direction of the city. The dark buildings of Ravenwood stretch away
 into the storm. Police lights flash somewhere several blocks away. Something burns faintly further
 east — a low orange glow against the rain clouds.
@@ -593,9 +655,11 @@ He turns toward the bollard control panel beside the gate.
 *SFX: heavy mechanical grinding; steel posts descending slowly into the road surface; hydraulic
 hiss locking flush with the asphalt.*
 
-The street opens. East and west. The city waits. Jim steps through the gate onto the open street.
+Raven opens south to Cedar. Jim steps through the gate onto the street.
 
-*Player control — full open world. The Ravenwood city exploration phase begins.*
+*Player control — open world, and the keycard is the thing that opens it. Each remaining bollard
+line is lowered at its own panel: Cedar east of Raven, and Cedar west of the hotel — the one
+pointing at the Police Station. The city unlocks in the order the player walks it.*
 
 ---
 
@@ -618,7 +682,7 @@ the hotel. This is an entire city.
 
 *AI-generated room concept, for visual reference — see [`Locations/Downtown_Ravenwood.md`](../Locations/Downtown_Ravenwood.md) for the full room writeup.*
 
-Pearl's Diner sits on the corner of Main Street and Caldwell Avenue. A classic roadside diner.
+Pearl's Diner sits on the corner of Main Street and Heron Street. A classic roadside diner.
 Neon sign still buzzing faintly overhead: **PEARL'S — OPEN 24 HOURS.**
 
 The front windows are partially shattered. Rain blows through the broken glass onto the
@@ -634,7 +698,7 @@ the register.
 *Interaction prompt: [READ NOTE]*
 
 > "If anyone comes in — food is in the back. Help yourself. We went to find the Hargrove family on
-> Dellwood Street. God help us all. — Pearl"
+> Willow Street. God help us all. — Pearl"
 
 Jim lowers the note slowly. The jukebox quietly moves to the next song.
 
@@ -720,7 +784,7 @@ Steelgate Refinery.
 
 *AI-generated room concept, for visual reference — see [`Locations/Downtown_Ravenwood.md`](../Locations/Downtown_Ravenwood.md) for the full room writeup.*
 
-The Ravenwood Public Library sits mid-block on Jefferson Street. A civic building from the 1930s.
+The Ravenwood Public Library sits mid-block on Chestnut Street. A civic building from the 1930s.
 Stone steps leading up to heavy wooden doors. One door hangs partially open. Inside: the library is
 dark except for emergency lighting near the exits. Tall shelves cast long shadows across the
 reading room floor. Rain drums against the high windows overhead. The building feels enormous and

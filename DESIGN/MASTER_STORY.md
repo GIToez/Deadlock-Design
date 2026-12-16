@@ -194,12 +194,30 @@ here.)*
 
 ### Chapter 3 — What Was Hidden (Underground)
 
-Jim descends into the [Vanguard Facility](Locations/Vanguard_Facility.md) beneath Memorial Park.
-Project Ashen and Black Vein are revealed. Before the finale, Jim sends one outbound message to
-Sarah — one-sided, uncertain whether it gets through. The facility is destroyed (or partially
-destroyed) by the end. **Jim's fate is left deliberately ambiguous.**
+Jim descends into the [Vanguard Facility](Locations/Vanguard_Facility.md) beneath Memorial Park —
+a staircase under the drained basin, and twenty steps down the rain sound stops.
 
-*Not yet written — content beyond this summary is `_TBD_`.*
+The facility is read as **three strata stacked in one shaft**, oldest at the bottom: a modern
+1968-onward floor of intake and processing, a mid-century institutional floor of wards and a
+solarium with a painted sky, and the founders' own 1887 stone at the bottom. The signage gets more
+honest the deeper it goes. **Project Ashen is revealed as a turn rather than a plan** — controlled
+adaptation that failed for a century, until the failures were reappraised as a weapon (see
+[`CANON.md`](CANON.md) → "Origin of the Outbreak") — and the V-CASE pipeline is revealed as its
+intake, which means every person Detective Cole could not account for is in this building.
+
+Between the middle and lower floors, a still-powered **Vanguard screening arch classifies Jim
+himself as a V-CASE**, with nobody left to appeal to. A field assay he runs on himself agrees and
+dates his exposure to the hotel. On the lower floor he finds the founders' Deep Registry, the
+first subject still in its cell (**ASHEN-01**), and Vanguard's own hardened uplink — the one line
+Deadlock never cut — from which he sends his single outbound message to Sarah.
+
+He then holds open the facility's containment purge by hand at the vein face, which cannot be
+fired remotely or on a timer. **The game cuts on the burn starting, not on Jim. His fate is left
+deliberately ambiguous.**
+
+*(Full location design: [`Locations/Vanguard_Facility.md`](Locations/Vanguard_Facility.md).
+Scene-by-scene: [`Scripts/Chapter_3_What_Was_Hidden.md`](Scripts/Chapter_3_What_Was_Hidden.md) —
+23 scenes, written 2026-12-02.)*
 
 ### Epilogue — One More Night
 
