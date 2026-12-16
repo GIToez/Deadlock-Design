@@ -449,3 +449,30 @@ of clones; real buildings are roughly double the width per storey.
   `memorial_park_founders_memorial_concept.png` in as a labelled reference; the bronze figure, water
   basin and five-wedge medallion are right in the committed version. Wedge labels and the archway
   inscription are below legible size at this scale.
+
+### The valley seal
+
+The four edges that make the town a trap had no art of any kind. `city-layout.md` left the ridge,
+the flanks and the river band deliberately unpainted so the seal would read as metadata with
+nothing behind it; these three say what should go there.
+
+| edge | concept |
+|---|---|
+| North Ridge, and the same treatment for both flanks | `ravenwood_north_ridge_concept.png` |
+| The river band along the south | `ravenwood_river_band_concept.png` |
+| Ravenwood Bridge, the only crossing | `ravenwood_bridge_concept.png` |
+
+The ridge is drawn as impassable rather than merely steep: unbroken pine canopy, rock outcrops,
+two landslip fans, and a fire track that switchbacks a short way up and stops dead at a slip. The
+fence and warning sign at its foot are the legible edge — the player should be able to tell from
+the ground that there is no way over.
+
+The bridge carries canon's `OAKRIDGE 35` sign on the southern approach. **Highway 13 itself is not
+drawn and should not be** — it is a fixed, non-interactive shot per Chapter 1's convention, and the
+physical trace of the Highway 13 confrontation lives in the police station's wrecked patrol lot,
+not on the road.
+
+One thing the river concept raises: its storm drain outfall is a large circular pipe discharging
+into the river, drawn big enough to walk into. **The sewer network is still absent from every
+document.** If it is ever built, this outfall is where it meets daylight, and the concept should be
+treated as having made that choice by accident rather than by design.
