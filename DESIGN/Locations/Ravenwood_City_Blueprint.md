@@ -204,6 +204,42 @@ new map. But two of its stages assume city geometry:
 
 ---
 
+## What a block should look like — concept
+
+![Ravenwood intersection — concept](../Assets/Reference/ravenwood_intersection_concept.png)
+
+One junction, four corners, four different kinds of building: a single-storey garage with roller
+shutters and a fenced yard; two-storey red brick commercial with ground-floor shopfronts, an awning
+and a service alley; a pale stone civic building with a columned portico; a terrace of narrow houses
+with porches and front gardens.
+
+For comparison, the same junction as currently built — every building the hotel's west wing at a
+different width:
+
+![Ravenwood intersection — as built](../Assets/Reference/ravenwood_intersection_as_built.png)
+
+**The gap is architectural, not geometric.** No arrangement of one façade reads as a town. What the
+city needs before any more layout work is a second and third building kit: a flat-fronted commercial
+strip with shopfronts at ground level, a single-storey house, a low industrial shed. Once blocks can
+be built from different materials and heights, the block depth and row count answer themselves.
+
+Two things the concept settles on its own:
+
+- **Blocks are shallower than ours.** Buildings sit close to the street with little interior. The
+  built blocks are 2720 px deep with two 464 px alleys — alleys wider than a whole street (272 px).
+- **Row count is the wrong question.** Nothing here is "two rows" or "three rows". Each block is
+  built to suit what it is: the terrace runs its frontage, the garage sprawls across its lot, the
+  civic building stands alone. Fit the block to its use, not to a template.
+
+### Settled regardless of when the city gets built
+
+1. **Two rows, not three.** The middle row of a three-row block is seen from one alley and nowhere else.
+2. **Alleys must be narrower than streets.** 160 px, not 464.
+3. **Block interiors are paved, not grass.** Every block in town is currently lawn between buildings.
+4. **Interior treatment follows use** — service alley for commercial, yards for residential, lot for mixed.
+
+---
+
 ## Town traversal — the city is the dungeon
 
 This implements, rather than overrides, the locked `CITY DESIGN` direction: *"Ravenwood is not a
