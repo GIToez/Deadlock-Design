@@ -363,3 +363,89 @@ outlying locations optional lore.
 
 **The fourth bell clue is on a founder's gravestone at Hillside Cemetery.** The Chapel mural, the
 Library prayer book and the Cloister statue give three; the fourth is outside the walls.
+
+---
+
+## The city in concept — every block drawn
+
+Twenty-six overhead concepts generated 2026-12-16, all in one camera and one palette: the block seen
+from **directly overhead**, roofs from straight above, street-facing walls as upright bands, streets
+with lamps on all sides. Style-anchored to `ravenwood_intersection_concept.png`.
+
+**These are reference art, not geometry.** They show material, density and mood. The authoritative
+dimensions stay in `city-layout.md`: blocks 3552 x 2720 px, facade rows 576 px, widths 480 + 224N.
+
+### Why this camera
+
+Three earlier attempts came back in rotated three-quarter isometric and were rejected. The cause was
+the prompt, not the model — the phrase *"2.5D view looking down from above and slightly in front,
+roofs seen from above and walls facing the viewer"* describes isometric, and the style image could
+not override it because a style image carries only palette, outline, detail and shading. The fix was
+negative: *"NOT isometric. No 45-degree rotation, no corner of any building visible, no side walls
+receding, no diagonal lines, no vanishing point."* Keep that block in any future prompt.
+
+### The sixteen grid blocks
+
+Blocks are `(col,row)`, col 0–3 west→east, row 0–3 north→south. Every facade faces south.
+
+| block | fronts | holds | concept |
+|---|---|---|---|
+| (0,0) | Chestnut | Public Library, rear door open onto its alley | `ravenwood_block_0_0_library_concept.png` |
+| (1,0) | Chestnut | bakery cut-through; **C2** collapsed frontage | `ravenwood_block_1_0_bakery_concept.png` |
+| (2,0) | Chestnut | City Hall, front barricaded | `ravenwood_block_2_0_city_hall_concept.png` |
+| (3,0) | Chestnut | The Terraces; **C6** quarantine barrier | `ravenwood_block_3_0_terraces_concept.png` |
+| (0,1) | Main | ordinary trade; **P4** bus across Wren | `ravenwood_block_0_1_bus_closure_concept.png` |
+| (1,1) | Main | Pearl's Diner at the Heron corner, barbershop, pharmacy | `ravenwood_block_1_1_main_pearls_concept.png` |
+| (2,1) | Main | Memorial Circle band block, L-shaped | `ravenwood_block_2_1_park_band_concept.png` |
+| (3,1) | Main | Bookstore; burnt frontage across the road | `ravenwood_block_3_1_bookstore_concept.png` |
+| (0,2) | Cedar | Post Office and its loading yard | `ravenwood_block_0_2_post_office_concept.png` |
+| (1,2) | Cedar | band block, chained park gate | `ravenwood_block_1_2_park_band_concept.png` |
+| (2,2) | Cedar | band block, **park entrance and guardhouse** | `ravenwood_block_2_2_park_gate_concept.png` |
+| (3,2) | Cedar | Kessler's Auto Repair, Telephone Exchange | `ravenwood_block_3_2_auto_exchange_concept.png` |
+| (0,3) | Willow | hardware store, thrift store; **C3** Hargrove fire | `ravenwood_block_0_3_hardware_fire_concept.png` |
+| (1,3) | Cedar | **Ravenwood Hotel — built, not a concept** | — |
+| (2,3) | Willow | Riverside Apartments | `ravenwood_block_2_3_riverside_apts_concept.png` |
+| (3,3) | Willow | Ravenwood Motel | `ravenwood_block_3_3_motel_concept.png` |
+
+### The five districts
+
+Drawn at hotel scale — the main building about one block's footprint, grounds around it. Several
+picked up their canon secondaries unprompted.
+
+| district | concept | secondaries visible |
+|---|---|---|
+| Ravenwood Police Station | `police_station_grounds_concept.png` | sally port, rear compound |
+| St. Dymphna Hospital | `hospital_grounds_concept.png` | chapel wing, plant yard |
+| Steelgate Refinery | `refinery_grounds_concept.png` | rail siding, Machine Shops |
+| Worthy Academy | `academy_grounds_concept.png` | athletic field, Student Housing |
+| Our Lady of Solace | `monastery_grounds_concept.png` | cemetery, **Catacombs entrance** |
+
+### Off the grid
+
+| place | concept |
+|---|---|
+| Memorial Park interior, with the Founders Memorial | `memorial_park_overhead_concept.png` |
+| Hotel courtyard, boss-fight layout | `hotel_courtyard_layout_concept.png` |
+| Fire Station and City Courthouse, Police road | `ravenwood_fire_station_courthouse_concept.png` |
+| Detached residential street | `ravenwood_residential_street_concept.png` |
+| Outskirts farm | `ravenwood_outskirts_farm_concept.png` |
+
+### What the block fit study measured
+
+`ravenwood_block_fit_study.png` drops concepts into real slots at the 576 px facade height.
+
+Scaled that way, every one lands within 5% of a legal `480 + 224N` width — fire station 2258 (N=8),
+diner 2152 (N=7), refinery 1653 (N=5), police 1137 (N=3). **Two buildings fill a whole block edge.**
+The kit facades are tall and narrow and need four per row, which is why a built block reads as a wall
+of clones; real buildings are roughly double the width per storey.
+
+### Known faults in this set
+
+- **(0,3)** — the Hargrove fire is on the block's *west* side. C3 is Willow, the *south* frontage.
+- **(1,1)** — the diner's neon reads `DINER`, not `PEARL'S`. Canon makes a point of the name.
+- **(2,1)** — the chained park gate did not render; railings only. (1,2) has it.
+- **Hospital** — road paint came out garbled as `EMERGE4CA`.
+- **Memorial Park** — first pass drew a granite obelisk. Corrected by passing
+  `memorial_park_founders_memorial_concept.png` in as a labelled reference; the bronze figure, water
+  basin and five-wedge medallion are right in the committed version. Wedge labels and the archway
+  inscription are below legible size at this scale.
