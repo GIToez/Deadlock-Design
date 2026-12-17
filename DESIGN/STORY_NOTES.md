@@ -78,9 +78,12 @@
     have no idea what they are reviving. See `CANON.md` → "How containment failed."
     Still open: what Vanguard tells the squad the procedure is *for*, and whether anyone on the
     Vanguard side knows what it will do.
-  - **D01's whereabouts during the spin-off.** It caused the breach, so it is loose in the
-    facility while the squad is there — strong candidate for a mid-game encounter, and the
-    in-fiction reason the site is already wrecked on arrival. Not yet designed.
+  - ~~**D01's whereabouts during the spin-off.**~~ **Resolved 2026-12-17 by the user.** D01 is
+    loose at the secondary facility for the whole spin-off and is a **boss encounter there** — the
+    spin-off's existing armoured "broken containment rig" raid boss was redesignated ASHEN-D01 to
+    be exactly this. It is also the in-fiction reason the site is already wrecked when the squad
+    arrives. (The spin-off had previously used the name "Patient Zero" for that boss; that name
+    belongs to ASHEN-00 now and has been retired from it.)
   - **ASHEN-01's fate.** The Chapter 3 "sixth stone cell" boss was written as ASHEN-01, "The
     Mercy," the founders' first subject (admitted 1891). That end-boss role is now ASHEN-00's.
     Either 01 is retired into 00, or 01 remains as a lesser, earlier copy somewhere in the

@@ -327,7 +327,10 @@ discoveries:
   Whether ASHEN-01 still exists as a separate, lesser copy — and whether the monastery's "Mercy"
   name attaches to 00 — is open; see [`STORY_NOTES.md`](STORY_NOTES.md).)*
 - **ASHEN-D01** (DEPLOYMENT unit 01) and the D-series — the weaponised production line grown from
-  00's stock. This is what DEPLOYMENT is actually producing.
+  00's stock. This is what DEPLOYMENT is actually producing. **D01 is the one that got out on
+  outbreak night** and tore the production floor apart (see the breach chain above), so it is
+  loose at the secondary facility for the whole of the spin-off: it appears there as a boss in its
+  own right, still dragging the containment rig it was strapped into.
 
 **Not yet established** (do not invent): his name; the year he dug the face open and the year he
 was first contained; what exactly wakes him in the spin-off's capsule sequence; what he looks
