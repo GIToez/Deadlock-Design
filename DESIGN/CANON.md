@@ -119,8 +119,35 @@ spare batteries rather than a first flashlight, since he already has his own.
 
 ## Origin of the Outbreak
 
+### Black Vein and the Ashen virus — what they are
+
+*(Locked 2026-12-17 by the user.)*
+
+- **Black Vein is the source, and Vanguard found it — they did not make it.** It is something
+  natural with powerful **regenerative properties**: living tissue exposed to it heals far faster
+  than it should.
+- **Vanguard developed it for military use** — a way to strengthen soldiers: troops who recover
+  from wounds that should kill them and keep fighting. This work is **Project Ashen**.
+- **It was not originally meant to be a virus.** It became one through Vanguard's own
+  development: as they pushed it to work faster and spread through the body more completely, it
+  became transmissible.
+- **The Ashen virus** is what that work produced, and what infects Ravenwood. It is named for the
+  **ash-grey skin** of the infected. The regeneration doesn't stop where it should — it keeps
+  "repairing" past the point of being human: the mind goes, and what's left is a body that won't
+  stay down.
+- So the two names are two halves of one thing: **Black Vein** is the raw source; **Ashen** is the
+  virus Vanguard made from it, and the infection it causes.
+
+**Not yet established** (do not invent): what Black Vein physically is and where exactly it comes
+from; exactly how and when the work turned it transmissible; how the infection spreads person to
+person.
+
+### How Ravenwood, Vanguard and the outbreak connect
+
 The collapse of Ravenwood is tied to an outbreak connected to **Vanguard BioSystems** and
-**"Project Ashen."** The mutagen/infectious agent is named **Black Vein**. Ravenwood and Vanguard
+**"Project Ashen."** Its source is **Black Vein**, and the infection is the **Ashen virus** (see
+above; this replaces the earlier wording that called Black Vein itself "the mutagen/infectious
+agent"). Ravenwood and Vanguard
 share the same five founders (see "The Founders & the Five Crests" below) — the town was not an
 incidental host; it was built by the same people who built Vanguard, and the underground facility
 beneath Memorial Park was constructed at the same time as the town itself (1887). 

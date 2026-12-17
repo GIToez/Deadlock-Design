@@ -15,6 +15,17 @@
 
 ## Resolved / Superseded Items (kept for traceability)
 
+- ~~What is Black Vein — a virus, a parasite, a mineral, a fungus? Did Vanguard make it?~~
+  **Resolved 2026-12-17 by the user.** Black Vein is a natural source with regenerative
+  properties that Vanguard *found*; Vanguard developed it for military use (strengthening
+  soldiers — Project Ashen), and through that work it became a transmissible virus, the **Ashen
+  virus** (named for the ash-grey skin of the infected). The name "Ashen virus" was the user's
+  original name for the infection. Locked in [`CANON.md`](CANON.md) → "Origin of the Outbreak."
+  Still open: what Black Vein physically is, and exactly how it became transmissible. The user
+  notes that much of the older Black Vein wording elsewhere (e.g. the monastery's phrases, the
+  founders' 1887 "controlled adaptation" goal) came from earlier AI drafting and may be
+  placeholder; those passages are left as they are pending a decision.
+
 - ~~Are the location proper names (St. Dymphna Hospital, Worthy Academy, Steelgate Refinery, Our
   Lady of Solace Monastery, Ravenwood Police Station) placeholders?~~ **Resolved — confirmed.**
   All five names now appear consistently across three independent sources (the map image, the
