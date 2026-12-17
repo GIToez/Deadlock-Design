@@ -198,22 +198,30 @@ them apart is what makes the timeline work:
 **Era 2 — outbreak night: the breach.** What gets out now is the **engineered Ashen strain**,
 which did not exist until Project Ashen made it. Every link is Vanguard's:
 
-4. **The storm cut the power.** Three days of weather on the mountain took the facility's power
-   down, and the backup didn't hold. Containment at the facility *is* power: locks, seals,
-   filtered air, and the systems holding the test subjects.
-5. **He got out and tore the facility open** — labs, storage, and the containment holding Project
-   Ashen's engineered strain.
-6. **The Ashen strain escaped two ways at once**: **airborne**, through the wrecked facility's
-   ventilation, and **waterborne**, through flooded lower levels into drains, wells and the town's
-   water supply. The facility sits under the middle of town, so it surfaced everywhere at once.
-   This is why there is no single infection site and no orderly spread — a large part of Ravenwood
-   was exposed within the same few hours of the same night.
-7. **The airborne phase is short.** The strain does not survive long in open air once exposed to
+4. **The storm cut the power**, and the backup didn't hold. **This by itself releases nothing.**
+   A power failure fails *locks* — mag-locks, cell doors, restraints, lab doors. The strain is
+   sealed in culture tanks and vials and stays sealed. Losing power is what lets something out of
+   a cell; it is not what puts a virus in the air.
+5. **A deployment unit got out — [ASHEN-D01](#ashen-00--patient-zero).** A weaponised copy, in a
+   cell that cannot hold it without power.
+6. **D01 wrecked the production floor, and *that* is the release.** The culture tanks and vials of
+   engineered strain smashed open, the ventilation torn through, the lines into the water system
+   broken. Vanguard's entire stock of Ashen went loose because something with hands put it there.
+   **The release is physical damage, not a leak.**
+7. **ASHEN-00's capsule held.** His containment is a different class — sealed, mechanical, built
+   over a century for the one thing Vanguard could never kill — and it does not fail open when the
+   power goes. He is still inside it when the spin-off's squad arrives, which is itself a
+   statement about how afraid of him Vanguard is.
+8. **The Ashen strain escaped two ways at once**: **airborne**, through the wrecked ventilation,
+   and **waterborne**, through flooded lower levels into drains, wells and the town's water
+   supply. This is why there is no single infection site and no orderly spread — a large part of
+   Ravenwood was exposed within the same few hours of the same night.
+9. **The airborne phase is short.** The strain does not survive long in open air once exposed to
    daylight; it lasted the night because the exposure happened at night, in a storm, in enclosed
    spaces. By dawn the air is no longer the danger. **From that point on it transmits by blood and
    bites**, which is the outbreak Jim actually walks into.
-8. **Deadlock Protocol is the cover-up**, not a response to an unknown event. Vanguard knew
-   exactly what was in the air and water; the town was locked down rather than evacuated.
+10. **Deadlock Protocol is the cover-up**, not a response to an unknown event. Vanguard knew
+    exactly what was in the air and water; the town was locked down rather than evacuated.
 
 The same storm that forced Jim off Highway 13 is the storm that cut the facility's power. He
 arrived the one night it mattered.
@@ -291,6 +299,25 @@ in the town:
 He cannot simply be killed by ordinary means — he takes every wound inflicted on him and closes
 it. The intended realisation in Chapter 3 is not "I need the right weapon" but **"this cannot be
 killed, and that is what the purge is for."**
+
+**What a hundred and thirty years did to him.** *(Locked 2026-12-17 by the user.)* ASHEN-00 did
+not spend that time sitting in a cell. **He is the experiment, continuously, and always has been.**
+Every iteration of Project Ashen was worked out on him: dosed, opened up, sampled, injured on
+purpose and watched while it closed. He is both the subject and the source — the strain was
+developed *out of* him as much as tested *on* him, and the D-series is grown from his stock.
+Consequences:
+
+- **He is not a man any more, and he is not one mutation either.** The change is cumulative:
+  a hundred and thirty years of being altered, each round leaving something behind. Whatever he
+  is now, it is layered — Vanguard's work grown into and over itself, including the hardware
+  (ports, anchors, restraint points) that a century of procedures left in him.
+- **His regeneration is the most developed thing about him**, because it has been stressed,
+  measured and pushed harder than any tissue has ever been. This is why nothing the player carries
+  can finish him, and why the purge exists.
+- **They have been trying to kill him for most of that time, too** — ADAPTATION's failure to
+  repeat him is also a failure to end him.
+- **Whether he has been aware for any of it** is deliberately open, and should stay open. It is
+  the single most horrifying question the facility raises, and it is worse unanswered.
 
 **Naming and the copies.** Designations after 00 are copies grown from him, not independent
 discoveries:

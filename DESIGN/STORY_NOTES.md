@@ -69,9 +69,18 @@
     connected. A third site tunnelling toward Memorial Park needs a stated reason it doesn't break
     that rule (most likely: **the shaft was never finished** — the user's phrasing was that it is
     "supposed to connect").
-  - **What wakes him in the capsule**, given his cell/containment already failed earlier that
-    night. Strongest option on the table: the squad does it themselves without knowing — Vanguard
-    orders the vat/capsule procedure and the soldiers carry it out.
+  - ~~**What wakes him in the capsule**, given his cell/containment already failed earlier that
+    night.~~ **Resolved 2026-12-17 by the user.** His capsule never failed — a power cut fails
+    locks, not sealed containers, so the release had to be *physical*: ASHEN-D01, a deployment
+    copy, got out of a cell that needed power and smashed the production floor open (tanks, vials,
+    ventilation, water lines). 00's capsule is a different class and held. The squad then wakes
+    him by carrying out Vanguard's vat/capsule procedure — **ordered, not stumbled into**; they
+    have no idea what they are reviving. See `CANON.md` → "How containment failed."
+    Still open: what Vanguard tells the squad the procedure is *for*, and whether anyone on the
+    Vanguard side knows what it will do.
+  - **D01's whereabouts during the spin-off.** It caused the breach, so it is loose in the
+    facility while the squad is there — strong candidate for a mid-game encounter, and the
+    in-fiction reason the site is already wrecked on arrival. Not yet designed.
   - **ASHEN-01's fate.** The Chapter 3 "sixth stone cell" boss was written as ASHEN-01, "The
     Mercy," the founders' first subject (admitted 1891). That end-boss role is now ASHEN-00's.
     Either 01 is retired into 00, or 01 remains as a lesser, earlier copy somewhere in the
