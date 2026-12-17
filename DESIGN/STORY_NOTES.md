@@ -16,15 +16,43 @@
 ## Resolved / Superseded Items (kept for traceability)
 
 - ~~What is Black Vein — a virus, a parasite, a mineral, a fungus? Did Vanguard make it?~~
-  **Resolved 2026-12-17 by the user.** Black Vein is a natural source with regenerative
-  properties that Vanguard *found*; Vanguard developed it for military use (strengthening
-  soldiers — Project Ashen), and through that work it became a transmissible virus, the **Ashen
-  virus** (named for the ash-grey skin of the infected). The name "Ashen virus" was the user's
-  original name for the infection. Locked in [`CANON.md`](CANON.md) → "Origin of the Outbreak."
-  Still open: what Black Vein physically is, and exactly how it became transmissible. The user
-  notes that much of the older Black Vein wording elsewhere (e.g. the monastery's phrases, the
-  founders' 1887 "controlled adaptation" goal) came from earlier AI drafting and may be
-  placeholder; those passages are left as they are pending a decision.
+  **Resolved 2026-12-17 by the user.** Black Vein is an **ancient virus sealed in the rock** that
+  Vanguard *found*; it regenerates tissue but barely transmits on its own. Vanguard developed it
+  for military use (soldiers who survive mortal wounds — Project Ashen), and breeding it faster
+  and more aggressive is what made it highly contagious: the **Ashen strain**, named for the
+  ash-grey skin of the infected. "Ashen virus" was the user's original name for the infection.
+  Raw Black Vein exposure and the Ashen strain produce *different* results — raw is rarer, slower
+  and produces gross mutation; the Ashen strain produces the standard grey infected. Locked in
+  [`CANON.md`](CANON.md) → "Origin of the Outbreak."
+  Still open: what Black Vein is microscopically, which traits were engineered vs. already
+  present, and how raw-exposure mutation maps onto the named creature classifications.
+
+- ~~How containment failed on outbreak night ("the mountain exhaled," locked 2026-12-02).~~
+  **Superseded 2026-12-17 by the user.** The 2026-12-02 version had no patient zero: Vanguard's
+  Foundry-side tunnel bypassed the monks' seal, and three days of storm drove water through the
+  cave network, pushing vein-saturated air up through every fracture in the valley. The new
+  version keeps the storm as the trigger and the dug-open vein face as the root cause, but routes
+  the breach through the facility instead of the mountain: **the storm cut the facility's power,
+  backup failed, and patient zero — the man who dug into the vein face, the worst raw exposure of
+  anyone — escaped containment and wrecked the labs**, releasing the engineered Ashen strain into
+  the ventilation and the flooded lower levels (and so into the town's drains, wells and water).
+  The airborne phase lasts only the night (daylight ends it); after that it is blood and bites.
+  See [`CANON.md`](CANON.md) → "How containment failed, and why that night."
+  **Consequence to check:** this is why the facility's own records/encounters matter in Chapter 3,
+  and it makes patient zero a concrete on-screen entity rather than an absence. Open: patient
+  zero's name, what he is now, where he is during the game, and whether he is the same entity as
+  any already-documented creature. (The spin-off game's main-quest boss is named **ASHEN-D01**, a
+  Project Ashen deployment unit; the user has indicated patient zero *could* be linked to it, but
+  that link is **not yet locked** — do not treat it as canon.)
+
+- **Open flag — pre-Vanguard Black Vein material may be placeholder.** The user notes that much
+  of the older Black Vein wording elsewhere came from earlier AI drafting: specifically the
+  monastery's folkloric phrases ("The Mercy That Should Not Be Asked For," "the stone that mends
+  wrongly"), the monks' centuries of documented contact, and the 1887 founders' original
+  "controlled adaptation" goal (which reads as a *medical* aim, where the locked 2026-12-17
+  material makes the **soldier/military application** the point). None of it strictly contradicts
+  the new canon, so per rule 10 it is left in place pending the user's decision. Flagged here so
+  it isn't mistaken for settled intent.
 
 - ~~Are the location proper names (St. Dymphna Hospital, Worthy Academy, Steelgate Refinery, Our
   Lady of Solace Monastery, Ravenwood Police Station) placeholders?~~ **Resolved — confirmed.**

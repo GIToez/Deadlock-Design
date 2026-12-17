@@ -123,24 +123,35 @@ spare batteries rather than a first flashlight, since he already has his own.
 
 *(Locked 2026-12-17 by the user.)*
 
-- **Black Vein is the source, and Vanguard found it — they did not make it.** It is something
-  natural with powerful **regenerative properties**: living tissue exposed to it heals far faster
-  than it should.
-- **Vanguard developed it for military use** — a way to strengthen soldiers: troops who recover
-  from wounds that should kill them and keep fighting. This work is **Project Ashen**.
-- **It was not originally meant to be a virus.** It became one through Vanguard's own
-  development: as they pushed it to work faster and spread through the body more completely, it
-  became transmissible.
-- **The Ashen virus** is what that work produced, and what infects Ravenwood. It is named for the
-  **ash-grey skin** of the infected. The regeneration doesn't stop where it should — it keeps
-  "repairing" past the point of being human: the mind goes, and what's left is a body that won't
-  stay down.
-- So the two names are two halves of one thing: **Black Vein** is the raw source; **Ashen** is the
-  virus Vanguard made from it, and the infection it causes.
+- **Black Vein is an ancient virus, sealed in the rock, and Vanguard found it — they did not make
+  it.** It is the dark seams running through the deep cave system under the mountains: the virus
+  has been shut in down there, cut off from the surface, since long before there were people to
+  catch it.
+- **What it does is regenerate.** Living tissue it infects heals far faster than it should —
+  wounds close, broken bone comes back harder, injuries that should be fatal aren't.
+- **Raw Black Vein is a poor virus by its own standards, which is why it never got out on its
+  own.** It barely transmits (it takes direct, heavy exposure — dust, water, an open wound — and
+  proximity to an infected person is not enough), it is slow to take hold, and it usually kills
+  or burns out in its host before it can go anywhere.
+- **Vanguard developed it for military use** — soldiers who recover from wounds that should kill
+  them and keep fighting. This work is **Project Ashen**. They bred it for the traits they wanted:
+  faster regeneration, works on anyone, takes hold in hours instead of weeks. Making it faster and
+  more aggressive inside a body is the same thing as making it far better at spreading, and that
+  is how a virus that had been stuck in a cave for millennia became one that can take a town in a
+  night.
+- **The Ashen virus (the "Ashen strain")** is that engineered version, and it is what infects
+  Ravenwood. It is named for the **ash-grey skin** of the infected. The regeneration doesn't stop
+  where it should — it keeps "repairing" past the point of being human: the mind goes, and what's
+  left is a body that won't stay down.
+- **Raw Black Vein and the Ashen strain do not produce the same thing.** Almost everything in
+  Ravenwood is Vanguard's clean, fast strain — the grey infected. Heavy *raw* exposure is rarer,
+  slower and far worse: the uncontrolled growths and gross physical mutation seen in advanced
+  cases, rather than a standard shambler.
 
-**Not yet established** (do not invent): what Black Vein physically is and where exactly it comes
-from; exactly how and when the work turned it transmissible; how the infection spreads person to
-person.
+**Not yet established** (do not invent): what Black Vein physically is at the microscopic level
+and how old it is; exactly which of the Ashen strain's traits were engineered and which were
+already there; the precise relationship between raw-exposure mutation tiers and the named creature
+classifications below.
 
 ### How Ravenwood, Vanguard and the outbreak connect
 
@@ -164,19 +175,45 @@ facility runs two programmes side by side — **ADAPTATION**, the founders' orig
 almost sentimentally, and **DEPLOYMENT**, which is what the money is actually for. The V-CASE
 pipeline exists to feed DEPLOYMENT.
 
-**How containment failed, and why that night.** Vanguard tunnelled from the Foundry side to bypass
-the monks' seal (above), and what that seal had held shut was the one point where the deep vein
-network met open air. Three days of storm then drove water into the network at the ridge with
-nowhere to go but through, pushing vein-saturated air up through every fracture in the valley —
-into basements, drains, wells and ventilation. **There is no patient zero in the usual sense: the
-mountain exhaled, and the storm is why.** The same storm that forced Jim off Highway 13 is the
-reason there was anything in Ravenwood to be forced into.
+**How containment failed, and why that night.** *(Rewritten 2026-12-17 by the user, replacing the
+previous "the mountain exhaled" account — see below.)* The breach is a chain, and every link is
+Vanguard's:
 
-*(Both locked 2026-12-02, replacing "not yet established." Full treatment:
+1. **They dug too deep.** Excavation opened the sealed vein face itself — the point where the deep
+   network met open air — and let out something that had been shut in the rock since before
+   Ravenwood existed.
+2. **Patient zero is the man who dug it open.** He took the worst *raw* Black Vein exposure of
+   anyone, which is why he is not like anything else in the game: everything in Ravenwood is
+   Vanguard's engineered strain, and he is the original. Raw exposure at that dose doesn't produce
+   a standard infected — it produced something Vanguard kept in containment rather than buried.
+3. **The storm cut the power.** Three days of weather on the mountain took the facility's power
+   down, and the backup didn't hold. Containment at the facility *is* power: locks, seals,
+   filtered air, and the systems holding the test subjects.
+4. **He got out and tore the facility open** — labs, storage, and the containment holding Project
+   Ashen's engineered strain.
+5. **The Ashen strain escaped two ways at once**: **airborne**, through the wrecked facility's
+   ventilation, and **waterborne**, through flooded lower levels into drains, wells and the town's
+   water supply. The facility sits under the middle of town, so it surfaced everywhere at once.
+   This is why there is no single infection site and no orderly spread — a large part of Ravenwood
+   was exposed within the same few hours of the same night.
+6. **The airborne phase is short.** The strain does not survive long in open air once exposed to
+   daylight; it lasted the night because the exposure happened at night, in a storm, in enclosed
+   spaces. By dawn the air is no longer the danger. **From that point on it transmits by blood and
+   bites**, which is the outbreak Jim actually walks into.
+7. **Deadlock Protocol is the cover-up**, not a response to an unknown event. Vanguard knew
+   exactly what was in the air and water; the town was locked down rather than evacuated.
+
+The same storm that forced Jim off Highway 13 is the storm that cut the facility's power. He
+arrived the one night it mattered.
+
+*(Locked 2026-12-02 and substantially revised 2026-12-17; see
+[`STORY_NOTES.md`](STORY_NOTES.md) → "Resolved / Superseded Items" for what the 2026-12-02 version
+said and why it changed. Full treatment:
 [`Locations/Vanguard_Facility.md`](Locations/Vanguard_Facility.md) and
 [`Scripts/Chapter_3_What_Was_Hidden.md`](Scripts/Chapter_3_What_Was_Hidden.md).)*
 
-**Black Vein is a natural formation, not something Vanguard manufactured or imported.** It runs
+**Black Vein is a natural formation, not something Vanguard manufactured or imported** (see "what
+they are," above: the seams in the rock hold the original virus). It runs
 through the natural cave system beneath the mountains
 around Ravenwood — the 1887 Memorial Park facility was built directly on top of it as the town's
 original, oldest access point. A second, later access point was established at
