@@ -45,6 +45,30 @@
   Project Ashen deployment unit; the user has indicated patient zero *could* be linked to it, but
   that link is **not yet locked** — do not treat it as canon.)
 
+- **ASHEN-00 / the secondary facility — open items (added 2026-12-17).** Locked: patient zero is
+  **ASHEN-00**, the man who dug the vein face open and the original every later designation copies
+  (01 = ADAPTATION replication attempts, D-series = DEPLOYMENT production). The spin-off runs
+  concurrently with the horror game at a **secondary Vanguard facility just outside Ravenwood**
+  (partly above ground — yards, sky, exfil pad — with a shaft meant to connect to the Memorial
+  Park facility); ASHEN-00 breaks out there at the end of the spin-off's main quest, returns to
+  the vein face, and Jim finishes him in Chapter 3. Open:
+  - **Which breach released the strain into Ravenwood?** The 2026-12-17 chain in `CANON.md` has
+    the release coming up into the town's air and water. If ASHEN-00 and the labs are at the
+    secondary facility outside town, that site's breach has to reach the valley (storm water,
+    groundwater, the unfinished shaft) — or the Memorial Park facility's own power loss has to
+    account for the town-wide exposure, or both.
+  - **Compartmentalization.** Memorial Park (1887) and Steelgate (1968) are canonically not
+    connected. A third site tunnelling toward Memorial Park needs a stated reason it doesn't break
+    that rule (most likely: **the shaft was never finished** — the user's phrasing was that it is
+    "supposed to connect").
+  - **What wakes him in the capsule**, given his cell/containment already failed earlier that
+    night. Strongest option on the table: the squad does it themselves without knowing — Vanguard
+    orders the vat/capsule procedure and the soldiers carry it out.
+  - **ASHEN-01's fate.** The Chapter 3 "sixth stone cell" boss was written as ASHEN-01, "The
+    Mercy," the founders' first subject (admitted 1891). That end-boss role is now ASHEN-00's.
+    Either 01 is retired into 00, or 01 remains as a lesser, earlier copy somewhere in the
+    facility. The monastery's "Mercy" name may transfer to 00.
+
 - **Open flag — pre-Vanguard Black Vein material may be placeholder.** The user notes that much
   of the older Black Vein wording elsewhere came from earlier AI drafting: specifically the
   monastery's folkloric phrases ("The Mercy That Should Not Be Asked For," "the stone that mends

@@ -182,10 +182,11 @@ Vanguard's:
 1. **They dug too deep.** Excavation opened the sealed vein face itself — the point where the deep
    network met open air — and let out something that had been shut in the rock since before
    Ravenwood existed.
-2. **Patient zero is the man who dug it open.** He took the worst *raw* Black Vein exposure of
-   anyone, which is why he is not like anything else in the game: everything in Ravenwood is
-   Vanguard's engineered strain, and he is the original. Raw exposure at that dose doesn't produce
-   a standard infected — it produced something Vanguard kept in containment rather than buried.
+2. **Patient zero is the man who dug it open — [ASHEN-00](#ashen-00--patient-zero).** He took the
+   worst *raw* Black Vein exposure of anyone, which is why he is not like anything else in either
+   game: everything in Ravenwood is Vanguard's engineered strain, and he is the original. Raw
+   exposure at that dose doesn't produce a standard infected — it produced something Vanguard kept
+   in containment rather than buried.
 3. **The storm cut the power.** Three days of weather on the mountain took the facility's power
    down, and the backup didn't hold. Containment at the facility *is* power: locks, seals,
    filtered air, and the systems holding the test subjects.
@@ -245,6 +246,61 @@ Black Vein sites become physically connected, and only because Vanguard delibera
 connection. This doesn't change the 1887/1968 sites' own compartmentalization from each other,
 above; it means Vanguard's culpability isn't "made an unforeseeable scientific discovery" but
 "found generations of documented warnings, understood them, and proceeded anyway."
+
+## ASHEN-00 — Patient Zero
+
+*(Locked 2026-12-17 by the user.)*
+
+**ASHEN-00 is patient zero: the man who dug open the vein face, and the original from which every
+Project Ashen subject after him is a copy.** The designation is the point — he is **00**, and
+everything numbered **01** and after is a replication attempt. He took raw Black Vein at a dose no
+one else has, did not die of it, and has been held under the facility ever since. He is the thing
+ADAPTATION was trying to make, and did make, once, and then spent the rest of its existence
+failing to repeat and failing to kill.
+
+**He appears in both games, on the same night.** *Deadlock Protocol: Vanguard* runs
+**concurrently with** *Deadlock Protocol* — what is happening at Vanguard's own site while Jim is
+in the town:
+
+- **Where the spin-off takes place: the secondary facility.** A separate Vanguard compound
+  **just outside Ravenwood**, not the 1887 facility under Memorial Park. It is partly above
+  ground — yards, open sky, a landing pad the squad exfils from — over its own lab levels, and
+  Vanguard was driving a shaft from it **intended to connect to the Memorial Park facility under
+  the town**. ASHEN-00 is held here because this is where the production line is: DEPLOYMENT needs
+  the original to grow copies from.
+- **In the spin-off**, the squad's main quest ends with ASHEN-00 waking in the containment capsule
+  and breaking out. They fight him; **he is not finished there.**
+- **He goes back to the vein face.** Out of the secondary facility and toward the oldest point of
+  contact, under Memorial Park.
+- **In the horror game**, Jim reaches that facility in Chapter 3 and **finishes him off.** This is
+  the final boss of *Deadlock Protocol*.
+
+He cannot simply be killed by ordinary means — he takes every wound inflicted on him and closes
+it. The intended realisation in Chapter 3 is not "I need the right weapon" but **"this cannot be
+killed, and that is what the purge is for."**
+
+**Naming and the copies.** Designations after 00 are copies grown from him, not independent
+discoveries:
+- **ASHEN-01** and subsequent ADAPTATION subjects — the founders' and Vanguard's attempts to
+  reproduce what 00 is. *(Note: the Chapter 3 "sixth stone cell" boss was previously written as
+  ASHEN-01, "The Mercy," the founders' first subject admitted 1891. That role is now ASHEN-00's.
+  Whether ASHEN-01 still exists as a separate, lesser copy — and whether the monastery's "Mercy"
+  name attaches to 00 — is open; see [`STORY_NOTES.md`](STORY_NOTES.md).)*
+- **ASHEN-D01** (DEPLOYMENT unit 01) and the D-series — the weaponised production line grown from
+  00's stock. This is what DEPLOYMENT is actually producing.
+
+**Not yet established** (do not invent): his name; the year he dug the face open and the year he
+was first contained; what exactly wakes him in the spin-off's capsule sequence; what he looks
+like; whether ASHEN-01 survives as a separate creature; the secondary facility's name, its date,
+and whether the connecting shaft was ever finished.
+
+**Open conflict to resolve (do not silently fix):** the secondary facility is a *third* Vanguard
+site, alongside the 1887 Memorial Park facility and the 1968 Steelgate excavation. Existing canon
+(below) states the Memorial Park and Steelgate sites are deliberately **not** physically
+connected, and frames the outbreak as having two origin threads. A third site driving a shaft
+toward Memorial Park needs reconciling with that compartmentalization — and with which site's
+breach put the strain into the town's air and water. See
+[`STORY_NOTES.md`](STORY_NOTES.md).
 
 ## Major Character Relationships
 
