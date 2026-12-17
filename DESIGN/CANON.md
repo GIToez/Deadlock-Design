@@ -176,32 +176,43 @@ almost sentimentally, and **DEPLOYMENT**, which is what the money is actually fo
 pipeline exists to feed DEPLOYMENT.
 
 **How containment failed, and why that night.** *(Rewritten 2026-12-17 by the user, replacing the
-previous "the mountain exhaled" account — see below.)* The breach is a chain, and every link is
-Vanguard's:
+previous "the mountain exhaled" account — see below.)* This happens in **two eras**, and keeping
+them apart is what makes the timeline work:
 
-1. **They dug too deep.** Excavation opened the sealed vein face itself — the point where the deep
+**Era 1 — the 1890s: the discovery, which did *not* cause an outbreak.**
+
+1. **They dug too deep.** Excavation opened the sealed vein face — the point where the deep
    network met open air — and let out something that had been shut in the rock since before
    Ravenwood existed.
 2. **Patient zero is the man who dug it open — [ASHEN-00](#ashen-00--patient-zero).** He took the
    worst *raw* Black Vein exposure of anyone, which is why he is not like anything else in either
-   game: everything in Ravenwood is Vanguard's engineered strain, and he is the original. Raw
-   exposure at that dose doesn't produce a standard infected — it produced something Vanguard kept
-   in containment rather than buried.
-3. **The storm cut the power.** Three days of weather on the mountain took the facility's power
+   game: everything in Ravenwood today is Vanguard's engineered strain, and he is the original.
+   Raw exposure at that dose doesn't produce a standard infected — it produced something Vanguard
+   kept in containment rather than buried.
+3. **And then nothing happened, for over a century.** This is the load-bearing point: **raw Black
+   Vein barely transmits** (see "what they are," above). Cutting the vein open infected the man
+   standing in it and went no further. The mountain being open is *not* why Ravenwood falls — if
+   raw exposure alone could take a town, it would have taken Ravenwood in the 1890s. The intervening
+   decades are Vanguard failing to replicate ASHEN-00 and, later, building something that spreads.
+
+**Era 2 — outbreak night: the breach.** What gets out now is the **engineered Ashen strain**,
+which did not exist until Project Ashen made it. Every link is Vanguard's:
+
+4. **The storm cut the power.** Three days of weather on the mountain took the facility's power
    down, and the backup didn't hold. Containment at the facility *is* power: locks, seals,
    filtered air, and the systems holding the test subjects.
-4. **He got out and tore the facility open** — labs, storage, and the containment holding Project
+5. **He got out and tore the facility open** — labs, storage, and the containment holding Project
    Ashen's engineered strain.
-5. **The Ashen strain escaped two ways at once**: **airborne**, through the wrecked facility's
+6. **The Ashen strain escaped two ways at once**: **airborne**, through the wrecked facility's
    ventilation, and **waterborne**, through flooded lower levels into drains, wells and the town's
    water supply. The facility sits under the middle of town, so it surfaced everywhere at once.
    This is why there is no single infection site and no orderly spread — a large part of Ravenwood
    was exposed within the same few hours of the same night.
-6. **The airborne phase is short.** The strain does not survive long in open air once exposed to
+7. **The airborne phase is short.** The strain does not survive long in open air once exposed to
    daylight; it lasted the night because the exposure happened at night, in a storm, in enclosed
    spaces. By dawn the air is no longer the danger. **From that point on it transmits by blood and
    bites**, which is the outbreak Jim actually walks into.
-7. **Deadlock Protocol is the cover-up**, not a response to an unknown event. Vanguard knew
+8. **Deadlock Protocol is the cover-up**, not a response to an unknown event. Vanguard knew
    exactly what was in the air and water; the town was locked down rather than evacuated.
 
 The same storm that forced Jim off Highway 13 is the storm that cut the facility's power. He
@@ -269,7 +280,9 @@ in the town:
   the town**. ASHEN-00 is held here because this is where the production line is: DEPLOYMENT needs
   the original to grow copies from.
 - **In the spin-off**, the squad's main quest ends with ASHEN-00 waking in the containment capsule
-  and breaking out. They fight him; **he is not finished there.**
+  and breaking out. He is a full boss fight and the squad **does put him down** — and then he gets
+  back up. He regenerates. "Defeating" him buys the squad their exfil; it does not kill him, and
+  nothing they carry can.
 - **He goes back to the vein face.** Out of the secondary facility and toward the oldest point of
   contact, under Memorial Park.
 - **In the horror game**, Jim reaches that facility in Chapter 3 and **finishes him off.** This is

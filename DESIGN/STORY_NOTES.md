@@ -56,7 +56,15 @@
     the release coming up into the town's air and water. If ASHEN-00 and the labs are at the
     secondary facility outside town, that site's breach has to reach the valley (storm water,
     groundwater, the unfinished shaft) — or the Memorial Park facility's own power loss has to
-    account for the town-wide exposure, or both.
+    account for the town-wide exposure, or both. **Ruled out either way: the mountain/vein face
+    itself as the present-day source.** The vein was opened in the 1890s; raw Black Vein barely
+    transmits, so an open vein face cannot explain a town falling in one night 130 years later.
+    Only the engineered strain can, and that means a Vanguard site, not the rock.
+  - **Dates.** The 1890s discovery needs a year that sits with the facility's 1887 construction
+    and ASHEN-00's containment (the superseded ASHEN-01 text used "admitted 1891"). Also open:
+    when the secondary facility was built, and when Project Ashen first produced a transmissible
+    strain — the gap between "contained the original" and "built something that spreads" is most
+    of the backstory.
   - **Compartmentalization.** Memorial Park (1887) and Steelgate (1968) are canonically not
     connected. A third site tunnelling toward Memorial Park needs a stated reason it doesn't break
     that rule (most likely: **the shaft was never finished** — the user's phrasing was that it is
